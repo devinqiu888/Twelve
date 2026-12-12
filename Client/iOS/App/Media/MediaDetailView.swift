@@ -106,8 +106,13 @@ struct MediaDetailView: View {
             TransferCountTitle(direction: .download, title: state.savedCountTitle,
                                phase: state.writing ? L10n.text("正在存入照片") : L10n.text("正在下载"),
                                fraction: state.item == nil || state.waiting ? nil : state.overallProgress)
+                .padding(.horizontal, 12)
+                .frame(minHeight: 44)
+                .mediaControlBackground(in: Capsule())
         } else if action != nil || readingOriginal {
             transferIndicator
+                .frame(width: 44, height: 44)
+                .mediaControlBackground(in: Circle())
         } else {
             Menu {
                 Button(L10n.text("分享原件"), systemImage: "square.and.arrow.up") { Task { await useOriginal(.share) } }
@@ -125,12 +130,9 @@ struct MediaDetailView: View {
                     }
                 }
             } label: {
-                Label(L10n.text("更多操作"), systemImage: "ellipsis")
-                    .labelStyle(.iconOnly)
-                    .frame(height: 34)
+                MediaMoreButtonLabel()
             }
-            .buttonStyle(.bordered)
-            .buttonBorderShape(.capsule)
+            .buttonStyle(.plain)
         }
     }
 

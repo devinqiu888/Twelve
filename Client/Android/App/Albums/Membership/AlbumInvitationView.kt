@@ -19,10 +19,12 @@ import androidx.compose.runtime.saveable.rememberSaveable
         else -> {
             AlbumPageTitle(if (i == null) L10n.text(R.string.ui_join_with_a_link) else L10n.text(R.string.ui_album_invitation))
             if(i==null){
-                OutlinedTextField(url,{url=it},singleLine=true,label={Text(L10n.text(R.string.ui_album_invitation_link))},enabled=!vm.busy, modifier = Modifier.fillMaxWidth())
-                val address = android.net.Uri.parse(url.trim())
-                val valid = address.scheme.equals("https", ignoreCase = true) && !address.host.isNullOrBlank()
-                Button({ vm.preview(url) }, enabled = valid && !vm.busy, shapes = ButtonDefaults.shapes()) { Text(L10n.text(R.string.ui_continue)) }
+                AlbumGroup {
+                    OutlinedTextField(url,{url=it},singleLine=true,label={Text(L10n.text(R.string.ui_album_invitation_link))},enabled=!vm.busy, modifier = Modifier.fillMaxWidth())
+                    val address = android.net.Uri.parse(url.trim())
+                    val valid = address.scheme.equals("https", ignoreCase = true) && !address.host.isNullOrBlank()
+                    Button({ vm.preview(url) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), enabled = valid && !vm.busy, shapes = ButtonDefaults.shapes()) { Text(L10n.text(R.string.ui_continue)) }
+                }
             } else {
                 val canApply = !i.legacy && i.status == "new" && i.mode in setOf("link", "approval")
                 val closeLabel = if (canApply || i.legacy) L10n.text(R.string.ui_cancel) else L10n.text(R.string.qr_close)

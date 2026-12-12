@@ -28,6 +28,19 @@ struct AlbumService {
     }
 }
 
+@MainActor
+final class TestBackgroundExecution: UploadBackgroundExecution {
+    var expire: (@MainActor () -> Void)?
+    var progress: [Double] = []
+    var results: [Bool] = []
+
+    func begin(expiration: @escaping @MainActor () -> Void) { expire = expiration }
+    func update(completed: Int, total: Int, fraction: Double) {
+        progress.append((Double(completed) + fraction) / Double(total))
+    }
+    func finish(success: Bool) { results.append(success) }
+}
+
 @main
 @MainActor
 struct VerifyTransferLifetime {
@@ -38,7 +51,33 @@ struct VerifyTransferLifetime {
             try await Task.sleep(for: .milliseconds(1))
         }
     }
+    static func verifyBackgroundUpload() async throws {
+        let uploads = AlbumUploads(), gate = Gate()
+        let first = TestBackgroundExecution(), retry = TestBackgroundExecution()
+        uploads.enqueue(["first", "second"])
+        let second = uploads.remaining[1].id
+        uploads.start({ entry, progress in
+            if entry.id == second {
+                progress(0.5)
+                await gate.wait()
+            }
+        }, background: first, onFailure: { _ in preconditionFailure() })
+        try await until { gate.next != nil && first.progress.last == 0.75 }
+        first.expire?()
+        precondition(!uploads.running && uploads.retryID != nil && uploads.remaining.map(\.id) == [second])
+        precondition(first.results == [false])
+        uploads.start({ entry, _ in precondition(entry.id == second) },
+                      background: retry, onFailure: { _ in preconditionFailure() })
+        first.expire?()
+        gate.resume()
+        try await until { !uploads.running }
+        precondition(first.results == [false] && retry.results == [true])
+        precondition(retry.progress == [0.5, 1] && uploads.completed == 2)
+        print("Verified background progress, expiration, retry and late cancellation isolation.")
+    }
+
     static func main() async throws {
+        try await verifyBackgroundUpload()
         let uploads = AlbumUploads(), gate = Gate()
         var screen: AlbumUploads? = uploads
         screen!.enqueue(["a", "b"])
@@ -56,10 +95,15 @@ struct VerifyTransferLifetime {
         screen = uploads
         precondition(screen!.completed == 1 && screen!.remaining.count == 1 && screen!.failure != nil)
         let remainingID = screen!.remaining[0].id
-        screen!.acknowledgeFailure()
-        precondition(screen!.failure == nil && screen!.remaining.map(\.id) == [remainingID])
-        screen!.start({ entry, _ in attempted.append(entry.id) }, onFailure: { _ in })
+        let firstRetry = uploads.retryID
+        precondition(firstRetry != nil)
+        uploads.start({ _, _ in throw URLError(.timedOut) }, onFailure: { _ in })
         try await until { !uploads.running }
+        precondition(uploads.retryID != nil && uploads.retryID != firstRetry)
+        screen!.start({ entry, _ in attempted.append(entry.id) }, onFailure: { _ in })
+        precondition(uploads.retryID == nil && uploads.failure == nil && uploads.remaining.first?.id == remainingID)
+        try await until { !uploads.running }
+        precondition(uploads.retryID == nil)
         precondition(attempted.count == 3 && attempted[1] == attempted[2] && uploads.completed == 2)
         screen!.enqueue(["revoked"])
         screen!.start({ _, progress in await gate.wait(); progress(1) }, onFailure: { _ in })
@@ -110,6 +154,11 @@ struct VerifyTransferLifetime {
             uploadGate.resume()
             try await until { saves.status == nil && !uploads.running }
             precondition(uploads.completed == (stopUpload ? 0 : 1))
+            precondition((uploads.retryID != nil) == stopUpload && uploads.failure == nil)
+            if stopUpload {
+                uploads.discard()
+                precondition(uploads.retryID == nil && uploads.remaining.isEmpty)
+            }
             precondition(PhotoLibraryService.saved.count == startingCount + (stopUpload ? 1 : 0))
         }
         print("Verified concurrent transfer progress and independent stop in both directions.")

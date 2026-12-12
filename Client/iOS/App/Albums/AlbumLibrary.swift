@@ -67,7 +67,7 @@ final class AlbumLibrary: ObservableObject {
                 write(cached, key: id.zone)
             }
             coverRevision = UUID()
-        }, onFailure: { [weak self] error in
+        }, background: AlbumUploadBackground(), onFailure: { [weak self] error in
             if (error as? AlbumHTTPError)?.accessMayHaveChanged == true { await self?.refresh() }
         })
     }

@@ -59,7 +59,7 @@ internal fun OfficialDeviceAdmissionPage(vm: AlbumLibrary) {
                 AlbumAction(Icons.AutoMirrored.Rounded.ArrowBack,
                     stringResource(R.string.official_admission_back), !vm.busy, action = vm::exitOfficialEntry)
                 Text(stringResource(R.string.official_invite_title), Modifier.weight(1f),
-                    style = MaterialTheme.typography.titleMedium)
+                    textAlign = androidx.compose.ui.text.style.TextAlign.Center, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
                 if (!vm.officialNeedsCode) {
                     Box {
                         AlbumAction(Icons.Rounded.MoreHoriz, stringResource(R.string.official_device_options), !vm.busy) {
@@ -87,12 +87,14 @@ internal fun OfficialDeviceAdmissionPage(vm: AlbumLibrary) {
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(16.dp)
                 ) {
-                    InviteCodeField(code, { code = it }, stringResource(R.string.short_device_invite_label), !vm.busy, submit)
-                    Text(stringResource(R.string.short_device_invite_hint),
-                        style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    if (vm.officialInvitationPending) {
-                        Text(stringResource(R.string.official_invitation_pending),
+                    AlbumGroup {
+                        InviteCodeField(code, { code = it }, stringResource(R.string.short_device_invite_label), !vm.busy, submit)
+                        Text(stringResource(R.string.short_device_invite_hint),
                             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (vm.officialInvitationPending) {
+                            Text(stringResource(R.string.official_invitation_pending),
+                                style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
                     }
                     if (vm.busy) {
                         Text(L10n.text(R.string.ui_verifying_2), style = MaterialTheme.typography.bodyMedium)

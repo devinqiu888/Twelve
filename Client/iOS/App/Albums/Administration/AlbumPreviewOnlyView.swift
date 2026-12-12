@@ -29,12 +29,9 @@ struct AlbumPreviewOnlyView: View {
                         photoDeletion.confirm([item], albumName: albumName)
                     }
                 } label: {
-                    Label(L10n.text("更多操作"), systemImage: "ellipsis")
-                        .labelStyle(.iconOnly)
-                        .frame(height: 34)
+                    MediaMoreButtonLabel()
                 }
-                .buttonStyle(.bordered)
-                .buttonBorderShape(.capsule)
+                .buttonStyle(.plain)
                 .padding(.horizontal, 16)
                 .padding(.top, 4)
             }

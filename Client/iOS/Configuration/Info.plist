@@ -73,6 +73,14 @@
 	<string>把你下载的原件保存到系统照片。</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>读取你选择的照片、实况照片和视频原件，上传到 拾贰。</string>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER).upload.*</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>processing</string>
+	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

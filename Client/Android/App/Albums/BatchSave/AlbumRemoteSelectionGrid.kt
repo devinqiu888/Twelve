@@ -76,7 +76,7 @@ private fun gridPreview(vm: AlbumLibrary, album: RemoteAlbum, item: RemoteItem):
     }
     androidx.compose.material3.pulltorefresh.PullToRefreshBox(isRefreshing=vm.refreshingMedia,onRefresh=vm::refreshMedia,modifier=Modifier.fillMaxSize()) {
     BoxWithConstraints(Modifier.fillMaxSize()) {
-        val columns=(maxWidth.value/100).toInt().coerceAtLeast(2)
+        val columns=(maxWidth.value / 90).toInt().coerceAtLeast(2)
         LazyVerticalGrid(GridCells.Fixed(columns),modifier=Modifier.fillMaxSize(),
             horizontalArrangement=Arrangement.spacedBy(2.dp),verticalArrangement=Arrangement.spacedBy(2.dp)) {
             items(vm.items,key={it.id}) { item ->

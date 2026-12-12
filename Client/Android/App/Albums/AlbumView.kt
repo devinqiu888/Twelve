@@ -32,7 +32,7 @@ import androidx.compose.ui.unit.dp
             },
             dismissButton = if (retry) ({ TextButton(dismiss) { Text(L10n.text(R.string.ui_later)) } }) else null)
     }
-    Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment=Alignment.CenterVertically) {
         AlbumAction(Icons.AutoMirrored.Rounded.ArrowBack,L10n.text(R.string.ui_back_to_member_albums),!vm.busy, action = vm::back)
         if (vm.uploading || vm.running) Column(Modifier.weight(1f)) {
             if (vm.uploading) TransferProgressRing(transfers, upload = true)
@@ -105,7 +105,7 @@ import androidx.compose.ui.unit.dp
         ) {
             androidx.compose.foundation.lazy.LazyColumn(Modifier.fillMaxSize()) {
                 item {
-                    Column(Modifier.fillMaxWidth().padding(top = 64.dp),
+                    Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 64.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         when {
@@ -114,16 +114,16 @@ import androidx.compose.ui.unit.dp
                                 Text(L10n.text(R.string.ui_loading_albums))
                             }
                             vm.mediaLoadFailed -> {
-                                Text(L10n.text(R.string.ui_couldnt_load_album), style = MaterialTheme.typography.titleLarge)
+                                Text(L10n.text(R.string.ui_couldnt_load_album), fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, style = MaterialTheme.typography.titleLarge)
                                 OutlinedButton(vm::refreshMedia) { Text(L10n.text(R.string.ui_retry)) }
                             }
                             else -> {
-                                Icon(Icons.Rounded.PhotoLibrary, null, Modifier.size(52.dp),
+                                Icon(Icons.Rounded.PhotoLibrary, null, Modifier.size(72.dp),
                                     tint = MaterialTheme.colorScheme.onSurfaceVariant)
-                                Text(L10n.text(R.string.ui_no_photos_yet), style = MaterialTheme.typography.titleLarge)
+                                Text(L10n.text(R.string.ui_no_photos_yet), fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, style = MaterialTheme.typography.titleLarge)
                                 Text(if (canUpload) L10n.text(R.string.ui_tap_the_plus_button_in_the_top_right_to_add)
                                     else L10n.text(R.string.ui_photos_and_videos_will_appear_here_when_friends_upload_them),
-                                    style = MaterialTheme.typography.bodyMedium)
+                                    textAlign = androidx.compose.ui.text.style.TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
                             }
                         }
                     }
