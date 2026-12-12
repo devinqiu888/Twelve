@@ -1,0 +1,5 @@
+<resources>
+    <string name="album_locked">"Encrypted album"</string>
+    <string name="album_owned">"Owned by me"</string>
+    <string name="album_shared">"Shared with me"</string>
+</resources>

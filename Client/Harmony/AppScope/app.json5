@@ -1,0 +1,65 @@
+{
+  "app": {
+    "bundleName": "app.example.twelve",
+    "vendor": "Twelve",
+    "configuration": "$profile:configuration",
+    "versionCode": 17,
+    "versionName": "0.3.11",
+    "icon": "$media:app_icon",
+    "alternateIcons": [
+      {
+        "name": "classic",
+        "icon": "$media:app_classic"
+      },
+      {
+        "name": "newyear",
+        "icon": "$media:app_newyear"
+      },
+      {
+        "name": "springfestival",
+        "icon": "$media:app_springfestival"
+      },
+      {
+        "name": "valentine",
+        "icon": "$media:app_valentine"
+      },
+      {
+        "name": "qingming",
+        "icon": "$media:app_qingming"
+      },
+      {
+        "name": "labourday",
+        "icon": "$media:app_labourday"
+      },
+      {
+        "name": "dragonboat",
+        "icon": "$media:app_dragonboat"
+      },
+      {
+        "name": "qixi",
+        "icon": "$media:app_qixi"
+      },
+      {
+        "name": "nationalday",
+        "icon": "$media:app_nationalday"
+      },
+      {
+        "name": "wintersolstice",
+        "icon": "$media:app_wintersolstice"
+      },
+      {
+        "name": "christmas",
+        "icon": "$media:app_christmas"
+      },
+      {
+        "name": "birthday",
+        "icon": "$media:app_birthday"
+      },
+      {
+        "name": "redbull",
+        "icon": "$media:app_redbull"
+      }
+    ],
+    "label": "$string:app_name"
+  }
+}

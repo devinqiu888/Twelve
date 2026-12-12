@@ -1,0 +1,14 @@
+node_modules/
+build/
+DerivedData/
+.wrangler/
+.dev.vars*
+.env
+.env.*
+!.env.example
+wrangler.toml
+.DS_Store
+xcuserdata/
+*.xcuserstate
+data/
+/worktrees/

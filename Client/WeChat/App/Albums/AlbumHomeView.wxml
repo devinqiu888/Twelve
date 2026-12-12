@@ -1,0 +1,23 @@
+<view wx:if="{{official}}" class="screen">
+  <view class="title">拾贰 官方服务</view>
+  <view class="heading">我的相册</view>
+  <view wx:if="{{loading}}">正在加载相册…</view>
+  <view wx:elif="{{error}}">{{error}}<button bindtap="loadOfficial">重试</button></view>
+  <view wx:elif="{{!albums.length}}" class="muted">暂无相册</view>
+  <block wx:else><view wx:for="{{albums}}" wx:key="id" class="card-text">{{item.title}}</view></block>
+  <button class="secondary" bindtap="openOfficialInvitation">{{invitation ? '继续相册邀请' : '通过邀请加入相册'}}</button>
+</view>
+<view wx:else class="screen">
+  <text class="status">离线示例</text>
+  <view class="title">示例相册</view>
+  <view class="muted">相册内容随小程序提供。</view>
+  <button wx:for="{{albums}}" wx:key="id" id="album-{{item.id}}" class="album-card"
+    data-id="{{item.id}}" bindtap="openAlbum">
+    <image src="{{item.cover}}" mode="aspectFill" class="hero" />
+    <view class="card-text">
+      <view class="heading">{{item.title}}</view>
+      <view class="muted">{{item.items.length}} 项 · 照片与短片</view>
+    </view>
+  </button>
+  <button id="open-invitation" class="secondary" bindtap="openInvitation">查看相册邀请加入方式</button>
+</view>

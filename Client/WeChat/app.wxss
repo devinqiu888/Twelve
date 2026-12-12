@@ -1,0 +1,31 @@
+page {
+  background: #f8f5ef;
+  color: #202c28;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.screen { padding: 38rpx 36rpx calc(40rpx + env(safe-area-inset-bottom)); }
+.intro { margin-bottom: 30rpx; }
+.status { display: inline-block; color: #28604e; background: #e3ede4; border-radius: 40rpx; padding: 8rpx 20rpx; font-size: 23rpx; }
+.brand { font-family: Georgia, serif; font-size: 104rpx; line-height: 1.14; margin-top: 16rpx; letter-spacing: -4rpx; }
+.title { font-size: 58rpx; font-weight: 650; margin: 14rpx 0 8rpx; }
+.subtitle, .muted { color: #4f6058; font-size: 29rpx; line-height: 1.55; }
+.heading { font-size: 36rpx; font-weight: 650; margin-bottom: 6rpx; }
+.hero { width: 100%; height: 340rpx; display: block; border-radius: 24rpx; background: #e3ede4; }
+.section { margin-top: 28rpx; }
+.guide { border-top: 1px solid #d6ddd5; padding-top: 24rpx; }
+button::after { border: 0; }
+.primary, .secondary { margin-top: 20rpx; border-radius: 999rpx; font-size: 29rpx; font-weight: 600; }
+.primary { background: #255747; color: #fff; }
+.secondary { background: #e3ede4; color: #234b3d; }
+.secondary[disabled] { opacity: 0.48; }
+.album-card, .tile { background: #fff; color: #202c28; padding: 0; overflow: hidden; border-radius: 24rpx; text-align: left; line-height: normal; }
+.album-card { margin-top: 28rpx; }
+.album-card .hero { border-radius: 0; }
+.card-text { padding: 24rpx; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20rpx; margin-top: 32rpx; }
+.tile { width: 100%; }
+.tile image { display: block; width: 100%; height: 225rpx; background: #e3ede4; }
+.tile-label { padding: 16rpx; font-size: 26rpx; }
+.media { display: block; width: 100%; height: 65vw; margin-top: 28rpx; border-radius: 24rpx; background: #1f2b27; overflow: hidden; }
+.pager { display: flex; gap: 20rpx; }
+.pager button { flex: 1; }

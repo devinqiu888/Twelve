@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="album_secondary">#635846</color>
+    <color name="album_on_secondary">#FFFFFF</color>
+    <color name="album_secondary_container">#EEE3CC</color>
+    <color name="album_on_secondary_container">#332A19</color>
+    <color name="album_tertiary">#365E61</color>
+    <color name="album_on_tertiary">#FFFFFF</color>
+    <color name="album_tertiary_container">#CDE9EB</color>
+    <color name="album_on_tertiary_container">#163C40</color>
+</resources>

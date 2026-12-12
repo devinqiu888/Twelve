@@ -1,0 +1,84 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { randomBytes,randomUUID,createHash } from 'node:crypto';
+import { once } from 'node:events';
+import { mkdtemp,rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
+import { createNASServer } from '../server.mjs';
+import { provisionPassword } from '../connection-gate.mjs';
+
+test('fresh instance requires connection password, separate membership, rotation and persistent throttling',async t=>{
+    const folder=await mkdtemp(join(tmpdir(),'pp-connect-'));let nas,base;
+    t.after(async()=>{await nas?.close();await rm(folder,{recursive:true,force:true});});
+    async function start(){nas=await createNASServer({publicOrigin:'https://photos.example',dataDir:folder,mode:'device'});nas.server.listen(0,'127.0.0.1');await once(nas.server,'listening');base='http://127.0.0.1:'+nas.server.address().port;}
+    function rotate(){const db=new DatabaseSync(join(folder,'albums.sqlite'));try{return provisionPassword(db);}finally{db.close();}}
+    await start();
+    const owner=randomBytes(32).toString('hex'),outsider=randomBytes(32).toString('hex'),id=randomUUID(),item=randomUUID(),api='/friend-albums';
+    const req=(path,key,token,data)=>fetch(base+path,{method:data?'POST':'GET',headers:{...(key?{Authorization:'Bearer '+key}:{}),
+        ...(token?{'X-Twelve-Connection':token}:{}),'Content-Type':'application/json'},body:data?JSON.stringify(data):undefined});
+    const exchange=password=>req(api+'/connection',null,null,{password});
+    assert.equal((await (await req(api+'/server-info')).json()).connectionPassword,1);
+    assert.equal((await exchange('not configured')).status,503);
+    assert.equal((await req(api,owner,null,{id,title:'家庭'})).status,403);
+    const password=rotate(),g=await (await exchange(password)).json();assert.ok(g.token);
+    assert.equal((await req(api,null,g.token)).status,401);
+    assert.equal((await req(api,owner,g.token,{id,title:'家庭'})).status,200);
+    assert.equal((await req(api+'/'+id+'/items',outsider,g.token)).status,404);
+    const {token}=await (await req(api+'/'+id+'/uploads',owner,g.token,{id:item,kind:'photo',components:{original:{size:1,filename:'1.jpg',sha256:createHash('sha256').update('a').digest('hex')}}})).json();
+    const status='/friend-album-files/'+id+'/'+item+'/status';assert.equal((await req(status,token)).status,200);
+    const next=rotate();
+    assert.equal((await req(api,owner,g.token)).status,403);assert.equal((await req(status,token)).status,401);
+    for(let i=0;i<5;i++)assert.equal((await exchange(password)).status,403);
+    await nas.close();nas=null;await start();
+    const limit=await exchange(next);assert.equal(limit.status,429);assert.ok(+limit.headers.get('Retry-After')>0);
+    const fresh=await (await exchange(rotate())).json();
+    assert.equal((await (await req(api,owner,fresh.token)).json())[0].id,id);
+});
+
+test('optional NAS connection invitations are isolated, single-use, revocable and persistent',async t=>{
+    const folder=await mkdtemp(join(tmpdir(),'pp-invite-settings-'));
+    const {openAlbumDatabase}=await import('../database.mjs');
+    const {operations}=await import('../operations.mjs');
+    const {connectionGate}=await import('../connection-gate.mjs');
+    const {siteConsole}=await import('../site-console.mjs');
+    const adapter=openAlbumDatabase(folder), db=adapter.sqlite;
+    t.after(async()=>{adapter.close();await rm(folder,{recursive:true,force:true});});
+    const ops=operations(adapter,folder,'device',50);
+    const gate=connectionGate(db,adapter.transferKey), site=siteConsole(db,ops,gate,{name:'NAS',mode:'device',totalGiB:50});
+    const change=(kind,data)=>site.change(kind,data,'operator');
+    assert.equal(gate.invites.list(0).enabled,false);
+    const password=change('rotate',{confirm:true}).password;
+    const old=gate.exchange(password,'local').token;
+    const oldMedia=gate.transferKey('album');
+    change('policy',{enabled:true});
+    assert.throws(()=>gate.check(old),{status:403});
+    assert.throws(()=>gate.exchange(password,'local'),{status:403});
+    const code=change('issue',{maxUses:2,days:2}).code;
+    assert.equal(code.length,5);
+    assert.doesNotMatch(JSON.stringify(gate.invites.list(0).rows),new RegExp('"code"'));
+    const token=gate.exchange(code,'local').token;
+    gate.check(token);
+    const second=gate.exchange(code,'other').token;
+    gate.check(second);
+    assert.equal(gate.invites.list(0).rows[0].uses,2);
+    assert.throws(()=>gate.exchange(code,'local'),{status:403});
+    connectionGate(db,adapter.transferKey).check(token);
+    const mediaEpoch=gate.transferKey('album');
+    change('revoke',{id:gate.invites.list(0).rows[0].id});
+    assert.throws(()=>gate.check(second),{status:403});
+    assert.throws(()=>gate.check(token),{status:403});
+    assert.notEqual(gate.transferKey('album'),mediaEpoch);
+    change('policy',{enabled:false});
+    assert.notEqual(gate.transferKey('album'),oldMedia);
+    assert.throws(()=>gate.check(old),{status:403});
+    gate.check(gate.exchange(password,'local').token);
+    const member='7'.repeat(64),album=randomUUID();
+    db.prepare('INSERT INTO friend_albums VALUES(?,?,?,?,?)').run(album,member,'家人',randomUUID(),Date.now());
+    db.prepare('INSERT INTO friend_album_members(album_id,member) VALUES(?,?)').run(album,member);
+    const alias=site.identities(0).rows[0].id;assert.notEqual(alias,member);
+    change('identity',{id:alias,paused:true});assert.throws(()=>site.check(member),{status:403});
+    change('identity',{id:alias,paused:false});site.check(member);
+    assert.equal(site.identities(0).rows.length,1);
+});

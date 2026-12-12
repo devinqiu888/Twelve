@@ -1,0 +1,21 @@
+name: friendalbum-auth
+services:
+  auth:
+    build:
+      context: ../../../Backend/Auth
+      dockerfile: ../../Deploy/Auth/Docker/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${AUTH_PORT:-8788}:8788"
+    volumes:
+      - auth-data:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8788/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  auth-data:

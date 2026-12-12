@@ -1,0 +1,31 @@
+services:
+  albums:
+    build:
+      context: ../..
+      dockerfile: Deploy/NAS/Dockerfile
+    restart: unless-stopped
+    user: "${NAS_UID:-1000}:${NAS_GID:-1000}"
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${NAS_PORT:-8787}:8787"
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:?Set PUBLIC_ORIGIN to the public https origin of this NAS}
+      AUTH_MODE: ${AUTH_MODE:-feedmebro}
+      AUTH_ORIGIN: ${AUTH_ORIGIN:-}
+      ADMIN_ORIGIN: ${ADMIN_ORIGIN:-}
+      ALBUM_NAME: ${ALBUM_NAME:-我的 NAS 相册}
+      TOTAL_GIB: ${TOTAL_GIB:-50}
+      APPLE_APP_ID: ${APPLE_APP_ID:-}
+    volumes:
+      - type: bind
+        source: ${DATA_PATH:-./data}
+        target: /data
+        bind:
+          create_host_path: false
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/friend-albums/server-info').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

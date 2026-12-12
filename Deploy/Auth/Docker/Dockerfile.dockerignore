@@ -1,0 +1,6 @@
+**
+!shared
+!shared/*.mjs
+!shared/schema.sql
+!docker
+!docker/*.mjs

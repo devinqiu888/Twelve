@@ -1,0 +1,16 @@
+<view class="screen">
+  <text class="status">离线示例</text>
+  <block wx:if="{{album}}">
+    <view class="title">{{album.title}}</view>
+    <view class="muted">{{album.description}}</view>
+    <view class="muted">{{album.items.length}} 项</view>
+    <view class="grid">
+      <button wx:for="{{album.items}}" wx:key="id" id="media-{{item.id}}" class="tile"
+        data-id="{{item.id}}" bindtap="openMedia">
+        <image src="{{item.thumb}}" mode="aspectFill" />
+        <view class="tile-label">{{item.title}}<text wx:if="{{item.kind === 'video'}}"> · 视频</text></view>
+      </button>
+    </view>
+  </block>
+  <view wx:else class="title">找不到此示例相册</view>
+</view>

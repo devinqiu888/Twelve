@@ -1,0 +1,5 @@
+<resources>
+    <string name="album_owned">我拥有的</string>
+    <string name="album_shared">好友分享</string>
+    <string name="album_locked">加密相册</string>
+</resources>

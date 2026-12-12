@@ -1,0 +1,49 @@
+{
+  "name": "twelve-selfhost",
+  "main": "Backend/Cloud/SelfHosted/worker.js",
+  "compatibility_date": "2026-06-02",
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {
+    "SELFHOST_CONSOLE": "enabled",
+    "FRIEND_ALBUM_NAME": "我的相册",
+    "FRIEND_ALBUM_AUTH_MODE": "device",
+    "FRIEND_ALBUM_TOTAL_GIB": "50",
+    "FRIEND_ALBUM_DELETION_WRITES": "enabled",
+    "ALBUM_ZONE": "example.com"
+  },
+  "d1_databases": [
+    {
+      "binding": "CLOUDSTORAGE_DB",
+      "database_name": "twelve-selfhost",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "CLOUDSTORAGE_BUCKET",
+      "bucket_name": "twelve-selfhost-media"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "ALBUM_EVENTS",
+        "class_name": "AlbumEventRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "album-events-v1",
+      "new_sqlite_classes": [
+        "AlbumEventRoom"
+      ]
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/30 * * * *"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="album_paper">#F9ECE3</color>
+    <color name="album_panel">#FFF7EF</color>
+    <color name="album_surface_low">#F5E5D7</color>
+    <color name="album_surface_high">#EED7C3</color>
+    <color name="album_ink">#352820</color>
+    <color name="album_muted">#695446</color>
+    <color name="album_accent">#795032</color>
+    <color name="album_on_accent">#FFF7EF</color>
+    <color name="album_tonal">#F3D9C2</color>
+    <color name="album_on_tonal">#523823</color>
+    <color name="album_outline">#8D7360</color>
+    <color name="album_download">#206831</color>
+    <color name="album_error">#A4252C</color>
+    <color name="album_on_error">#FFFFFF</color>
+    <color name="album_error_panel">#FFE0DF</color>
+    <color name="album_welcome">#F9ECE3</color>
+</resources>

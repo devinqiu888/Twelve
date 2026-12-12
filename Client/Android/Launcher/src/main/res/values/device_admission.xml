@@ -1,0 +1,24 @@
+<resources>
+    <string name="official_admission_error_title">暂未加入官方服务</string>
+    <string name="official_invite_title">官方邀请码</string>
+    <string name="short_device_invite_hint">输入签发方提供的五位字母数字邀请码。</string>
+    <string name="official_invite_confirm">加入</string>
+    <string name="official_connect_authorized">使用已有准入</string>
+    <string name="official_device_options">设备选项</string>
+    <string name="official_device_needs_code">这台设备需要五位邀请码才能加入官方服务。</string>
+    <string name="official_discovery_failure">暂时无法连接 拾贰 官方服务，请重试。</string>
+    <string name="official_invitation_pending">完成验证后继续打开相册邀请。</string>
+    <string name="official_invitation_mismatch">邀请与官方服务不匹配。</string>
+    <string name="official_admission_back">返回</string>
+    <string name="official_admission_acknowledge">返回输入</string>
+    <string name="official_album_device_limit">官方服务的每个共享相册最多可加入 50 台设备。</string>
+    <string name="short_device_invite_label">官方设备邀请码，5 位</string>
+    <string name="short_admission_invalid_input">邀请码或设备资料无效，请检查后重试。</string>
+    <string name="short_admission_device_required">服务无法验证这台设备，请重试。</string>
+    <string name="short_admission_not_found">此设备暂时无法使用五位邀请码。</string>
+    <string name="short_admission_required">设备邀请码无效、已过期或不可使用。</string>
+    <string name="short_admission_slow_down">操作过于频繁，请在 %1$d 秒后重试。</string>
+    <string name="short_admission_unavailable">设备准入暂时不可用，请重试。</string>
+    <string name="short_admission_failure">设备准入失败，请重试。</string>
+    <string name="official_short_admission_unavailable">官方五位设备邀请码暂不可用，请稍后重试。</string>
+</resources>

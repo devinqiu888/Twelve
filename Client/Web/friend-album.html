@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <meta name="referrer" content="no-referrer" />
+        <title>拾贰 邀请</title>
+        <style>
+            html {
+                color-scheme: light dark;
+                font: 18px/1.6 system-ui;
+            }
+            main {
+                max-width: 28rem;
+                margin: 15vh auto;
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            button {
+                font: inherit;
+                padding: 0.6rem 1.1rem;
+                border-radius: 0.6rem;
+                border: 0;
+                background: #075657;
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <h1>拾贰 邀请</h1>
+            <p>
+                请在 iPhone 上打开「拾贰」。如果链接停在浏览器，可复制地址，在 App
+                首页选择「通过链接加入」。
+            </p>
+            <button type="button" id="copy">复制邀请链接</button>
+            <p role="status" id="status"></p>
+        </main>
+        <script>
+            document.querySelector('#copy').onclick = async () => {
+                const status = document.querySelector('#status');
+                try {
+                    await navigator.clipboard.writeText(location.href);
+                    status.textContent = '邀请链接已复制';
+                } catch {
+                    status.textContent = '请从浏览器地址栏复制链接';
+                }
+            };
+        </script>
+    </body>
+</html>

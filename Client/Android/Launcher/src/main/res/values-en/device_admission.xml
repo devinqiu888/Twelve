@@ -1,0 +1,24 @@
+<resources>
+    <string name="official_admission_acknowledge">"Back to entry"</string>
+    <string name="official_admission_back">"Back"</string>
+    <string name="official_admission_error_title">"You haven’t joined the official service yet"</string>
+    <string name="official_album_device_limit">"Each shared album on the Twelve service supports up to 50 devices."</string>
+    <string name="official_connect_authorized">"Use existing access"</string>
+    <string name="official_device_needs_code">"This device needs a five-character invitation code to join the official service."</string>
+    <string name="official_device_options">"Device options"</string>
+    <string name="official_discovery_failure">"Couldn’t connect to the Twelve official service. Try again."</string>
+    <string name="official_invitation_mismatch">"The invitation does not match the official service."</string>
+    <string name="official_invitation_pending">"Verify to continue opening the album invitation."</string>
+    <string name="official_invite_confirm">"Join"</string>
+    <string name="official_invite_title">"Official invitation code"</string>
+    <string name="official_short_admission_unavailable">"Five-character official device invitation codes are temporarily unavailable. Try again later."</string>
+    <string name="short_admission_device_required">"The service couldn’t verify this device. Try again."</string>
+    <string name="short_admission_failure">"Device registration failed. Try again."</string>
+    <string name="short_admission_invalid_input">"Invalid invitation code or device details. Check and try again."</string>
+    <string name="short_admission_not_found">"This device cannot currently use five-character invitation codes."</string>
+    <string name="short_admission_required">"The device invitation code is invalid, expired or unavailable."</string>
+    <string name="short_admission_slow_down">"Too many attempts. Try again in %1$d seconds."</string>
+    <string name="short_admission_unavailable">"Device registration is temporarily unavailable. Try again."</string>
+    <string name="short_device_invite_hint">"Enter the five-character alphanumeric invitation code from the issuer."</string>
+    <string name="short_device_invite_label">"Five-character official device invitation code"</string>
+</resources>

@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Twelve";
+"CFBundleName" = "Twelve";
+"NSCameraUsageDescription" = "Scan a Twelve connection code to connect to an album service.";
+"NSLocalNetworkUsageDescription" = "Connect to the NAS you select to browse shared albums and transfer photos and videos.";
+"NSPhotoLibraryAddUsageDescription" = "Save downloaded originals to Photos.";
+"NSPhotoLibraryUsageDescription" = "Upload the photos, Live Photos and original videos you select to Twelve.";

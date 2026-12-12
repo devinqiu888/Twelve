@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>StringsTable</key><string>Root</string>
+    <key>PreferenceSpecifiers</key>
+    <array>
+        <dict>
+            <key>Type</key><string>PSGroupSpecifier</string>
+            <key>Title</key><string>本机存储</string>
+            <key>FooterText</key><string>下次打开或返回 拾贰 时，清除本机缓存的原图、实况照片、视频、缩略图及相册列表。正在使用的文件会在使用结束后释放。不影响云端相册或已存入「照片」的项目。清理完成后开关自动关闭。</string>
+        </dict>
+        <dict>
+            <key>Type</key><string>PSToggleSwitchSpecifier</string>
+            <key>Title</key><string>下次打开时清理缓存</string>
+            <key>Key</key><string>Twelve.clearMediaCacheOnOpen</string>
+            <key>DefaultValue</key><false/>
+        </dict>
+    </array>
+</dict>
+</plist>

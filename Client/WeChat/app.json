@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "App/Servers/AlbumStartView",
+    "App/Albums/Membership/AlbumInvitationView",
+    "App/Albums/AlbumHomeView",
+    "App/Albums/AlbumView",
+    "App/Media/MediaDetailView"
+  ],
+  "window": {
+    "navigationBarTitleText": "拾贰",
+    "navigationBarBackgroundColor": "#f8f5ef",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f8f5ef"
+  }
+}

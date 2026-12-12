@@ -1,0 +1,27 @@
+<view class="screen">
+  <view class="intro">
+    <view class="brand">拾贰</view>
+    <view class="subtitle">一起拍下的，就放在一起。</view>
+  </view>
+  <view class="section">
+    <view class="heading">拾贰 官方服务</view>
+    <input wx:if="{{needsCode}}" placeholder="五位邀请码" value="{{code}}" bindinput="editCode" disabled="{{busy}}" />
+    <button class="primary" loading="{{busy}}" disabled="{{busy || (needsCode ? !valid : false)}}" bindtap="enterOfficial">{{needsCode ? '兑换并进入官方服务' : '进入官方服务'}}</button>
+    <view wx:if="{{error}}" class="muted">{{error}}</view>
+  </view>
+  <image class="hero" src="/App/Samples/twelve-harbor.jpg" mode="aspectFill" />
+  <view class="section">
+    <view class="heading">体验示例相册</view>
+    <view class="muted">内置照片和短片。打开即可浏览，无需登录。</view>
+    <button id="open-albums" class="primary" bindtap="openAlbums">浏览示例相册</button>
+  </view>
+  <view class="section guide">
+    <view class="heading">收到相册邀请？</view>
+    <button id="open-invitation" class="secondary" bindtap="openInvitation">查看加入方式</button>
+  </view>
+  <view class="section guide">
+    <view class="heading">连接自建服务</view>
+    <view class="muted">服务地址无法登记为小程序合法域名时，请在 拾贰 App 中连接。</view>
+    <button id="app-guide" class="secondary" bindtap="showAppGuide">下载 App 指引</button>
+  </view>
+</view>
