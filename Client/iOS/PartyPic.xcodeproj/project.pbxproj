@@ -1,0 +1,88 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		FA0000000000000000000020 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/google/GoogleSignIn-iOS"; requirement = { kind = exactVersion; version = 9.1.0; }; };
+		FA0000000000000000000021 = {isa = XCSwiftPackageProductDependency; package = FA0000000000000000000020; productName = GoogleSignIn; };
+		FA0000000000000000000022 = {isa = PBXBuildFile; productRef = FA0000000000000000000021; };
+		FA0000000000000000000011 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OriginalPhotoResources.swift; path = Shared/OriginalPhotoResources.swift; sourceTree = SOURCE_ROOT; };
+		FA0000000000000000000012 = { isa = PBXBuildFile; fileRef = FA0000000000000000000011; };
+		FA0000000000000000000001 = {
+			isa = PBXProject;
+			attributes = { LastSwiftUpdateCheck = 1600; TargetAttributes = { FA0000000000000000000002 = { SystemCapabilities = { com.apple.SafariKeychain = { enabled = 1; }; }; }; }; };
+			buildConfigurationList = FA000000000000000000000A;
+			developmentRegion = zh-Hans;
+			knownRegions = ("zh-Hans", en, Base);
+			mainGroup = FA0000000000000000000003;
+			productRefGroup = FA0000000000000000000004;
+			projectDirPath = "";
+			packageReferences = (FA0000000000000000000020);
+			projectRoot = "";
+			targets = (FA0000000000000000000002);
+		};
+		FA0000000000000000000002 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA000000000000000000000B;
+			buildPhases = (FA0000000000000000000007, FA0000000000000000000008, FA0000000000000000000009);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (FA0000000000000000000005);
+			name = PartyPic;
+			productName = PartyPic;
+			packageProductDependencies = (FA0000000000000000000021);
+			productReference = FA0000000000000000000006;
+			productType = "com.apple.product-type.application";
+		};
+		FA0000000000000000000003 = { isa = PBXGroup; children = (FA0000000000000000000011, FA0000000000000000000005, FA0000000000000000000010, FA0000000000000000000004); sourceTree = "<group>"; };
+		FA0000000000000000000004 = { isa = PBXGroup; children = (FA0000000000000000000006); name = Products; sourceTree = "<group>"; };
+		FA0000000000000000000005 = { isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		FA0000000000000000000010 = { isa = PBXFileSystemSynchronizedRootGroup; path = Configuration; sourceTree = "<group>"; };
+		FA0000000000000000000006 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = PartyPic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA0000000000000000000007 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (FA0000000000000000000012); runOnlyForDeploymentPostprocessing = 0; };
+		FA0000000000000000000008 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (FA0000000000000000000022); runOnlyForDeploymentPostprocessing = 0; };
+		FA0000000000000000000009 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		FA000000000000000000000A = { isa = XCConfigurationList; buildConfigurations = (FA000000000000000000000C, FA000000000000000000000D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		FA000000000000000000000B = { isa = XCConfigurationList; buildConfigurations = (FA000000000000000000000E, FA000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		FA000000000000000000000C = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug; };
+		FA000000000000000000000D = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
+		FA000000000000000000000E = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Configuration/PartyPic.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Configuration/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.partypic;
+				PARTYPIC_GOOGLE_IOS_PREFIX = "277146707689-kj412gbeudu6hec5mlu4agkm8ihruvtb";
+				PRODUCT_NAME = PartyPic;
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_VERSION = 5.0;
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Debug;
+		};
+		FA000000000000000000000F = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Configuration/PartyPic.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Configuration/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.partypic;
+				PARTYPIC_GOOGLE_IOS_PREFIX = "277146707689-kj412gbeudu6hec5mlu4agkm8ihruvtb";
+				PRODUCT_NAME = PartyPic;
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_VERSION = 5.0;
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Release;
+		};
+	};
+	rootObject = FA0000000000000000000001;
+}

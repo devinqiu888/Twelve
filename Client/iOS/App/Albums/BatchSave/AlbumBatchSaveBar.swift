@@ -1,0 +1,81 @@
+import SwiftUI
+
+struct AlbumBatchSaveBar: ToolbarContent {
+    let batch: AlbumBatchSave
+    let items: [AlbumItem]
+    var uploads: AlbumUploads? = nil
+    let save: () -> Void
+
+    var body: some ToolbarContent {
+        if batch.status != nil || uploads?.running == true {
+            ToolbarItem(placement: .principal) {
+                AlbumTransferIndicators(uploads: uploads, state: batch.status)
+            }
+        }
+        if let state = batch.status {
+            ToolbarItem(placement: .topBarTrailing) {
+                if let uploads, uploads.running {
+                    Menu {
+                        Button("停止上传", action: uploads.stop)
+                        Button("停止下载", action: batch.stop).disabled(state.stopping)
+                    } label: { Label("传输操作", systemImage: "ellipsis.circle") }
+                } else {
+                    Button("停止下载", action: batch.stop).disabled(state.stopping)
+                }
+            }
+        } else if batch.selecting {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button("取消") { batch.setSelecting(false) }
+            }
+            ToolbarItem(placement: .topBarLeading) {
+                Button(!items.isEmpty && batch.selection.count == items.count ? "取消全选" : "全选") {
+                    batch.toggleAll(items)
+                }
+                .disabled(items.isEmpty)
+            }
+            ToolbarItem(placement: .confirmationAction) {
+                Button("保存到照片", systemImage: "square.and.arrow.down", action: save)
+                    .labelStyle(.iconOnly)
+                    .disabled(batch.selection.isEmpty)
+            }
+        }
+    }
+
+}
+
+struct AlbumTransferIndicators: View {
+    let uploads: AlbumUploads?
+    let state: AlbumBatchSave.Status?
+    var onAlbumCard = false
+
+    var body: some View {
+        let small = onAlbumCard || (uploads?.running == true && state != nil)
+        VStack(alignment: .leading, spacing: 1) {
+            if let uploads, uploads.running {
+                TransferCountTitle(direction: .upload, title: "已上传 \(uploads.completed)/\(uploads.total)",
+                                   phase: uploads.fraction == nil ? "正在准备上传" : "正在上传",
+                                   fraction: uploads.fraction == nil ? nil : uploads.overall, compact: small, activityOnly: onAlbumCard)
+            }
+            if let state {
+                TransferCountTitle(direction: .download, title: state.savedCountTitle, phase: state.phase,
+                                   fraction: state.item == nil || state.waiting || state.stopping ? nil : state.overallProgress,
+                                   compact: small, activityOnly: onAlbumCard)
+            }
+        }
+    }
+}
+
+extension AlbumBatchSave.Status {
+    var phase: String {
+        if stopping { return "正在停止下载" }
+        if waiting { return "等待下载" }
+        if writing { return "正在存入照片" }
+        return item == nil ? "正在准备下载" : "正在下载"
+    }
+
+    var savedCountTitle: String { "已保存 \(saved)/\(total)" }
+
+    var overallProgress: Double {
+        min(1, max(0, (Double(saved + failed) + fraction) / Double(max(1, total))))
+    }
+}
