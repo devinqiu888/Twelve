@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS site_policy(id INTEGER PRIMARY KEY CHECK(id=1),enabled INTEGER NOT NULL DEFAULT 0,epoch TEXT NOT NULL DEFAULT '');
+INSERT OR IGNORE INTO site_policy(id) VALUES(1);
+CREATE TABLE IF NOT EXISTS site_invites(id TEXT PRIMARY KEY,digest TEXT NOT NULL UNIQUE,created INTEGER NOT NULL,expires INTEGER NOT NULL,used INTEGER,grant TEXT UNIQUE,grant_expires INTEGER,revoked INTEGER NOT NULL DEFAULT 0,max_uses INTEGER NOT NULL DEFAULT 1 CHECK(max_uses BETWEEN 1 AND 1000));
+CREATE TABLE IF NOT EXISTS site_connection_grants (
+    token_hash TEXT PRIMARY KEY, invite_id TEXT NOT NULL REFERENCES site_invites(id), expires INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS site_grants_invite ON site_connection_grants(invite_id);
+CREATE INDEX IF NOT EXISTS site_invites_created ON site_invites(created,id);
+CREATE TABLE IF NOT EXISTS site_console_sessions(digest TEXT PRIMARY KEY,expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS site_budget(scope TEXT PRIMARY KEY,count INTEGER NOT NULL,expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS site_identities(member TEXT PRIMARY KEY,seen INTEGER NOT NULL,paused INTEGER NOT NULL DEFAULT 0);

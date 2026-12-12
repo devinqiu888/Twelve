@@ -1,0 +1,9 @@
+{
+  "appid": "touristappid",
+  "projectname": "拾贰",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "",
+  "setting": {
+    "urlCheck": true
+  }
+}

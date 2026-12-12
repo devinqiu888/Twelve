@@ -1,0 +1,23 @@
+<view class="screen">
+  <text class="status">离线示例</text>
+  <block wx:if="{{item}}">
+    <view bindtouchstart="startSwipe" bindtouchend="endSwipe" bindtouchcancel="cancelSwipe">
+      <view class="title">{{item.title}}</view>
+      <view class="muted">{{index + 1}} / {{items.length}} · {{item.kind === 'video' ? '视频' : '照片'}} · 左右滑动浏览</view>
+    </view>
+    <view id="media-surface" bindtouchstart="startSwipe" bindtouchend="endSwipe" bindtouchcancel="cancelSwipe">
+      <block wx:if="{{videoPath && !videoError}}">
+        <video wx:for="{{[videoId]}}" wx:for-item="playerId" wx:key="*this" id="{{playerId}}" class="media"
+          src="{{videoPath}}" poster="{{item.thumb}}" object-fit="contain" binderror="showVideoError"
+          enable-progress-gesture="{{false}}" />
+      </block>
+      <image wx:else class="media" src="{{item.thumb}}" mode="aspectFit" />
+    </view>
+    <view wx:if="{{videoError}}" class="muted" role="alert">{{videoError}}</view>
+    <view class="pager">
+      <button id="prev-media" class="secondary" bindtap="previous" disabled="{{index === 0}}">上一项</button>
+      <button id="next-media" class="secondary" bindtap="next" disabled="{{index + 1 === items.length}}">下一项</button>
+    </view>
+  </block>
+  <view wx:else class="title">找不到此示例媒体</view>
+</view>

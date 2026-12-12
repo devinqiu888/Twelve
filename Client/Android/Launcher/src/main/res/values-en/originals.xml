@@ -1,0 +1,21 @@
+<resources>
+    <string name="original_date">"Date added"</string>
+    <string name="original_failed">"Couldn’t open original. Try again."</string>
+    <string name="original_info">"Info"</string>
+    <string name="original_live">"Live Photo"</string>
+    <string name="original_loading">"Downloading original"</string>
+    <string name="original_pair_info">"Paired video"</string>
+    <string name="original_pair_play">"Play Live Photo"</string>
+    <string name="original_pair_save">"Saving to the gallery combines the pair into a motion photo. Sharing keeps the original photo and paired video separate."</string>
+    <string name="original_pair_size">"Paired video size"</string>
+    <string name="original_photo">"Photo"</string>
+    <string name="original_play">"Play original video"</string>
+    <string name="original_preview_only">"Preview only"</string>
+    <string name="original_save">"Save original"</string>
+    <string name="original_saved">"Saved"</string>
+    <string name="original_share">"Share original"</string>
+    <string name="original_size">"Original size"</string>
+    <string name="original_video">"Video"</string>
+    <string name="original_view">"View original photo"</string>
+    <string name="original_wait">"Waiting for a download slot"</string>
+</resources>

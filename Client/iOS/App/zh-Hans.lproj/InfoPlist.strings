@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "拾贰";
+"CFBundleName" = "拾贰";
+"NSCameraUsageDescription" = "扫描 拾贰 连接码，自动设置相册服务。";
+"NSLocalNetworkUsageDescription" = "连接你选择的局域网 NAS，浏览共享相册并传输照片和视频。";
+"NSPhotoLibraryAddUsageDescription" = "把你下载的原件保存到系统照片。";
+"NSPhotoLibraryUsageDescription" = "读取你选择的照片、实况照片和视频原件，上传到 拾贰。";

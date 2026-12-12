@@ -1,0 +1,11 @@
+<resources>
+    <string name="qr_title">扫描二维码</string>
+    <string name="qr_use_camera">使用相机</string>
+    <string name="qr_use_photo">从照片读取二维码</string>
+    <string name="qr_close">关闭</string>
+    <string name="qr_invalid_link">这不是可用的相册二维码。</string>
+    <string name="qr_google_unavailable">Google 扫码器暂不可用。再次点「使用相机」可用本机扫码，也可从照片读取。</string>
+    <string name="qr_camera_permission">相机权限未开启，也可以从照片读取二维码。</string>
+    <string name="qr_camera_unavailable">暂时无法打开相机，也可以从照片读取二维码。</string>
+    <string name="qr_photo_unrecognized">照片中未识别到可用二维码。</string>
+</resources>

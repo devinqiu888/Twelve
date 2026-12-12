@@ -1,0 +1,11 @@
+<resources>
+    <string name="qr_camera_permission">"Camera permission is off. You can also read a QR code from a photo."</string>
+    <string name="qr_camera_unavailable">"Couldn’t open the camera. You can also read a QR code from a photo."</string>
+    <string name="qr_close">"Close"</string>
+    <string name="qr_google_unavailable">"The Google scanner is unavailable. Tap Use camera again to use the device scanner, or choose a photo."</string>
+    <string name="qr_invalid_link">"This QR code cannot be used for an album."</string>
+    <string name="qr_photo_unrecognized">"No usable QR code found in this photo."</string>
+    <string name="qr_title">"Scan QR code"</string>
+    <string name="qr_use_camera">"Use camera"</string>
+    <string name="qr_use_photo">"Read QR code from photo"</string>
+</resources>

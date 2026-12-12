@@ -1,0 +1,1952 @@
+{
+  "string": [
+    {
+      "name": "ui_1_day",
+      "value": "1 day"
+    },
+    {
+      "name": "ui_30_days",
+      "value": "30 days"
+    },
+    {
+      "name": "ui_7_days",
+      "value": "7 days"
+    },
+    {
+      "name": "ui_accept_ownership",
+      "value": "Accept ownership"
+    },
+    {
+      "name": "ui_account_verification_failed_check_your_personal_sign_in_code_and",
+      "value": "Account verification failed. Check your personal sign-in code and try again."
+    },
+    {
+      "name": "ui_account_verification_failed_check_your_phone_number_and_verification_code",
+      "value": "Account verification failed. Check your phone number and verification code and try again."
+    },
+    {
+      "name": "ui_add_album",
+      "value": "Add album"
+    },
+    {
+      "name": "ui_add_originals",
+      "value": "Add originals"
+    },
+    {
+      "name": "ui_administrator_pairing_code",
+      "value": "Administrator pairing code"
+    },
+    {
+      "name": "ui_administrator_settings_updated",
+      "value": "Administrator settings updated"
+    },
+    {
+      "name": "ui_album_already_created",
+      "value": "Album already created."
+    },
+    {
+      "name": "ui_album_capacity",
+      "value": "Album capacity"
+    },
+    {
+      "name": "ui_album_closed",
+      "value": "Album closed"
+    },
+    {
+      "name": "ui_album_creation_limit_reached",
+      "value": "Album creation limit reached"
+    },
+    {
+      "name": "ui_album_device_authorization_qr_code",
+      "value": "Album device authorization QR code"
+    },
+    {
+      "name": "ui_album_encryption_state_has_changed",
+      "value": "Album encryption state has changed"
+    },
+    {
+      "name": "ui_album_invitation",
+      "value": "Album invitation"
+    },
+    {
+      "name": "ui_album_invitation_link",
+      "value": "Album invitation link"
+    },
+    {
+      "name": "ui_album_invitation_qr_code",
+      "value": "Album invitation QR code"
+    },
+    {
+      "name": "ui_album_name",
+      "value": "Album name"
+    },
+    {
+      "name": "ui_album_owner",
+      "value": "Album owner"
+    },
+    {
+      "name": "ui_album_permissions_changed",
+      "value": "Album permissions changed"
+    },
+    {
+      "name": "ui_album_service",
+      "value": "Album service"
+    },
+    {
+      "name": "ui_album_settings_2",
+      "value": "Album settings"
+    },
+    {
+      "name": "ui_albums",
+      "value": " albums"
+    },
+    {
+      "name": "ui_albums_2",
+      "value": "Albums: "
+    },
+    {
+      "name": "ui_albums_3",
+      "value": "\nAlbums: "
+    },
+    {
+      "name": "ui_all_members_of",
+      "value": "All members of “"
+    },
+    {
+      "name": "ui_allow_this_device_to_join",
+      "value": "Allow this device to join"
+    },
+    {
+      "name": "ui_an_https_address_is_required",
+      "value": "An HTTPS address is required"
+    },
+    {
+      "name": "ui_an_https_service_is_required",
+      "value": "An HTTPS service is required"
+    },
+    {
+      "name": "ui_anyone_with_the_link_can_join",
+      "value": "Anyone with the link can join"
+    },
+    {
+      "name": "ui_approve",
+      "value": "Approve"
+    },
+    {
+      "name": "ui_authentication",
+      "value": "Authentication: "
+    },
+    {
+      "name": "ui_authentication_2",
+      "value": "\nAuthentication: "
+    },
+    {
+      "name": "ui_authentication_method",
+      "value": "Authentication method"
+    },
+    {
+      "name": "ui_authorize",
+      "value": "Authorize"
+    },
+    {
+      "name": "ui_authorize_the_device_in_front_of_you",
+      "value": "Authorize the device in front of you?"
+    },
+    {
+      "name": "ui_available",
+      "value": "Available"
+    },
+    {
+      "name": "ui_back_to_album",
+      "value": "Back to album"
+    },
+    {
+      "name": "ui_back_to_album_settings",
+      "value": "Back to album settings"
+    },
+    {
+      "name": "ui_back_to_home",
+      "value": "Back to home"
+    },
+    {
+      "name": "ui_back_to_member_albums",
+      "value": "Back to member albums"
+    },
+    {
+      "name": "ui_can_save_originals",
+      "value": "Can save originals"
+    },
+    {
+      "name": "ui_can_upload_and_save",
+      "value": "Can upload and save"
+    },
+    {
+      "name": "ui_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "ui_cancel_remaining_uploads",
+      "value": "Cancel remaining uploads"
+    },
+    {
+      "name": "ui_check_album_creation_settings",
+      "value": "Check album creation settings"
+    },
+    {
+      "name": "ui_check_encryption_status_again",
+      "value": "Check encryption status again"
+    },
+    {
+      "name": "ui_check_the_album_name_and_how_members_join",
+      "value": "Check the album name and how members join"
+    },
+    {
+      "name": "ui_check_the_length_of_your_name_and_message",
+      "value": "Check the length of your name and message"
+    },
+    {
+      "name": "ui_check_the_service_address_and_signed_in_account_the_code",
+      "value": "Check the service address and signed-in account. The code is generated in the operator’s terminal and expires after ten minutes."
+    },
+    {
+      "name": "ui_check_your_phone_number_and_verification_code",
+      "value": "Check your phone number and verification code"
+    },
+    {
+      "name": "ui_checking_encryption_status",
+      "value": "Checking encryption status…"
+    },
+    {
+      "name": "ui_choose_an_album_service",
+      "value": "Choose an album service"
+    },
+    {
+      "name": "ui_claim_this_service",
+      "value": "Claim this service"
+    },
+    {
+      "name": "ui_close",
+      "value": "Close"
+    },
+    {
+      "name": "ui_close_paren",
+      "value": ")"
+    },
+    {
+      "name": "ui_close_quote",
+      "value": "”"
+    },
+    {
+      "name": "ui_co_manager",
+      "value": "Co-manager"
+    },
+    {
+      "name": "ui_comma",
+      "value": ", "
+    },
+    {
+      "name": "ui_confirm_again_to_retry_deletion_3",
+      "value": " Confirm again to retry deletion."
+    },
+    {
+      "name": "ui_connect_to_a_self_hosted_cloudflare_service",
+      "value": "Connect to a self-hosted Cloudflare service"
+    },
+    {
+      "name": "ui_connect_to_an_album_hosted_on_cloudflare",
+      "value": "Connect to an album hosted on Cloudflare"
+    },
+    {
+      "name": "ui_connect_to_an_album_on_your_home_or_private_nas",
+      "value": "Connect to an album on your home or private NAS"
+    },
+    {
+      "name": "ui_connect_to_nas",
+      "value": "Connect to NAS"
+    },
+    {
+      "name": "ui_connect_to_your_friends_album_service_to_join_their_album",
+      "value": "Connect to your friend’s album service to join their album."
+    },
+    {
+      "name": "ui_connected_self_hosted_services",
+      "value": "Connected self-hosted services"
+    },
+    {
+      "name": "ui_copy_invitation_link",
+      "value": "Copy invitation link"
+    },
+    {
+      "name": "ui_couldnt_complete_the_action_try_again",
+      "value": "Couldn’t complete the action. Try again."
+    },
+    {
+      "name": "ui_couldnt_confirm_the_new_album_go_back_and_refresh_the",
+      "value": "Couldn’t confirm the new album. Go back and refresh the list."
+    },
+    {
+      "name": "ui_couldnt_connect_to_the_twelve_official_service_try_again",
+      "value": "Couldn’t connect to the Twelve official service. Try again."
+    },
+    {
+      "name": "ui_couldnt_copy_the_link_use_the_share_menu",
+      "value": "Couldn’t copy the link. Use the share menu."
+    },
+    {
+      "name": "ui_couldnt_delete_photos",
+      "value": "Couldn’t delete photos"
+    },
+    {
+      "name": "ui_couldnt_finish_saving_to_gallery",
+      "value": "Couldn’t finish saving to gallery"
+    },
+    {
+      "name": "ui_couldnt_finish_writing_encrypted_media",
+      "value": "Couldn’t finish writing encrypted media"
+    },
+    {
+      "name": "ui_couldnt_finish_writing_temporary_file",
+      "value": "Couldn’t finish writing temporary file"
+    },
+    {
+      "name": "ui_couldnt_load_member_settings",
+      "value": "Couldn’t load member settings"
+    },
+    {
+      "name": "ui_couldnt_play_live_photo",
+      "value": "Couldn’t play Live Photo"
+    },
+    {
+      "name": "ui_couldnt_read_encryption_status",
+      "value": "Couldn’t read encryption status"
+    },
+    {
+      "name": "ui_couldnt_read_local_device_identity",
+      "value": "Couldn’t read local device identity"
+    },
+    {
+      "name": "ui_couldnt_read_original_try_again",
+      "value": "Couldn’t read original. Try again"
+    },
+    {
+      "name": "ui_couldnt_read_the_complete_original",
+      "value": "Couldn’t read the complete original"
+    },
+    {
+      "name": "ui_couldnt_read_the_device_verification_public_key",
+      "value": "Couldn’t read the device verification public key"
+    },
+    {
+      "name": "ui_couldnt_read_the_original_live_photo",
+      "value": "Couldn’t read the original Live Photo"
+    },
+    {
+      "name": "ui_couldnt_read_the_selected_photo",
+      "value": "Couldn’t read the selected photo"
+    },
+    {
+      "name": "ui_couldnt_restore_official_device_identity",
+      "value": "Couldn’t restore official device identity"
+    },
+    {
+      "name": "ui_couldnt_restore_the_album_check_your_connection_and_try_again",
+      "value": "Couldn’t restore the album. Check your connection and try again."
+    },
+    {
+      "name": "ui_couldnt_save_check_available_storage_and_try_again",
+      "value": "Couldn’t save. Check available storage and try again"
+    },
+    {
+      "name": "ui_couldnt_save_new_album_key",
+      "value": "Couldn’t save new album key"
+    },
+    {
+      "name": "ui_couldnt_send_verification_code",
+      "value": "Couldn’t send verification code"
+    },
+    {
+      "name": "ui_couldnt_share_original",
+      "value": "Couldn’t share original"
+    },
+    {
+      "name": "ui_couldnt_upload_part_of_the_original",
+      "value": "Couldn’t upload part of the original ("
+    },
+    {
+      "name": "ui_couldnt_verify_album_encryption",
+      "value": "Couldn’t verify album encryption"
+    },
+    {
+      "name": "ui_couldnt_verify_permission_to_create_an_album",
+      "value": "Couldn’t verify permission to create an album"
+    },
+    {
+      "name": "ui_couldnt_verify_service_encryption_status",
+      "value": "Couldn’t verify service encryption status"
+    },
+    {
+      "name": "ui_couldnt_verify_the_five_character_invitation_code_try_again",
+      "value": "Couldn’t verify the five-character invitation code. Try again."
+    },
+    {
+      "name": "ui_couldnt_verify_the_invitation_settings_check_them_before_sharing_the",
+      "value": "Couldn’t verify the invitation settings. Check them before sharing the link."
+    },
+    {
+      "name": "ui_couldnt_verify_the_simultaneous_download_limit_2",
+      "value": "Couldn’t verify the simultaneous download limit."
+    },
+    {
+      "name": "ui_couldnt_write_to_the_system_gallery",
+      "value": "Couldn’t write to the system gallery"
+    },
+    {
+      "name": "ui_create",
+      "value": "Create"
+    },
+    {
+      "name": "ui_create_album",
+      "value": "Create album"
+    },
+    {
+      "name": "ui_create_your_first_album_or_join_one_a_friend_has",
+      "value": "Create your first album or join one a friend has shared."
+    },
+    {
+      "name": "ui_creating",
+      "value": "Creating…"
+    },
+    {
+      "name": "ui_current_downloads",
+      "value": "Current downloads"
+    },
+    {
+      "name": "ui_custom_simultaneous_download_limits",
+      "value": "Custom simultaneous download limits"
+    },
+    {
+      "name": "ui_days",
+      "value": " days"
+    },
+    {
+      "name": "ui_decline",
+      "value": "Decline"
+    },
+    {
+      "name": "ui_delete_2",
+      "value": "Delete "
+    },
+    {
+      "name": "ui_delete_3",
+      "value": "Delete “"
+    },
+    {
+      "name": "ui_delete_album",
+      "value": "Delete album"
+    },
+    {
+      "name": "ui_delete_photo",
+      "value": "Delete photo"
+    },
+    {
+      "name": "ui_delete_photo_from_album",
+      "value": "Delete photo from album"
+    },
+    {
+      "name": "ui_delete_selected_photos",
+      "value": "Delete selected photos"
+    },
+    {
+      "name": "ui_deselect_all",
+      "value": "Deselect all"
+    },
+    {
+      "name": "ui_device_approved_but_the_album_could_not_be_loaded",
+      "value": "Device approved, but the album could not be loaded: "
+    },
+    {
+      "name": "ui_device_approved_but_the_credentials_could_not_be_saved_try",
+      "value": "Device approved, but the credentials could not be saved. Try again with the original invitation code."
+    },
+    {
+      "name": "ui_device_attestation_is_unavailable_or_expired",
+      "value": "Device attestation is unavailable or expired"
+    },
+    {
+      "name": "ui_device_authorized",
+      "value": "Device authorized."
+    },
+    {
+      "name": "ui_device_identity",
+      "value": "Device identity"
+    },
+    {
+      "name": "ui_device_invitation_code",
+      "value": "Device invitation code"
+    },
+    {
+      "name": "ui_device_options",
+      "value": "Device options"
+    },
+    {
+      "name": "ui_device_verification_failed_or_the_challenge_expired_try_again",
+      "value": "Device verification failed or the challenge expired. Try again."
+    },
+    {
+      "name": "ui_done_2",
+      "value": "Done"
+    },
+    {
+      "name": "ui_downloading",
+      "value": "Downloading"
+    },
+    {
+      "name": "ui_each_live_photo_counts_as_one_item_browsing_thumbnails_does",
+      "value": "Each Live Photo counts as one item. Browsing thumbnails does not use a slot. Downloads wait when the limit is reached."
+    },
+    {
+      "name": "ui_each_shared_album_on_the_twelve_service_supports_up_to",
+      "value": "Each shared album on the Twelve service supports up to 50 devices."
+    },
+    {
+      "name": "ui_encrypt_future_uploads",
+      "value": "Encrypt future uploads"
+    },
+    {
+      "name": "ui_encryption_cannot_be_turned_off_new_devices_need_the_owners",
+      "value": "Encryption cannot be turned off. New devices need the owner’s authorization. If all devices with keys are lost, recovery is impossible."
+    },
+    {
+      "name": "ui_encryption_cannot_be_turned_off_once_enabled",
+      "value": "Encryption cannot be turned off once enabled"
+    },
+    {
+      "name": "ui_encryption_state_changed_media_processing_stopped",
+      "value": "Encryption state changed. Media processing stopped"
+    },
+    {
+      "name": "ui_encryption_state_has_changed",
+      "value": "Encryption state has changed"
+    },
+    {
+      "name": "ui_end_to_end_encryption",
+      "value": "End-to-end encryption"
+    },
+    {
+      "name": "ui_end_to_end_encryption_is_off",
+      "value": "End-to-end encryption is off"
+    },
+    {
+      "name": "ui_end_to_end_encryption_is_on",
+      "value": "End-to-end encryption is on"
+    },
+    {
+      "name": "ui_enter_a_phone_number_with_country_code",
+      "value": "Enter a phone number with country code"
+    },
+    {
+      "name": "ui_enter_a_valid_device_invitation_code",
+      "value": "Enter a valid device invitation code."
+    },
+    {
+      "name": "ui_enter_a_valid_five_character_device_invitation_code",
+      "value": "Enter a valid five-character device invitation code"
+    },
+    {
+      "name": "ui_enter_a_whole_number_from_1_to",
+      "value": "Enter a whole number from 1 to "
+    },
+    {
+      "name": "ui_enter_the_code_issued_for_this_device_device_invitation_codes",
+      "value": "Enter the code issued for this device. Device invitation codes and album sharing links are different."
+    },
+    {
+      "name": "ui_enter_the_five_character_code_from_the_issuer",
+      "value": "Enter the five-character code from the issuer"
+    },
+    {
+      "name": "ui_enter_the_full_https_address_of_the_cloudflare_album_service",
+      "value": "Enter the full HTTPS address of the Cloudflare album service provided by your administrator, including the service path."
+    },
+    {
+      "name": "ui_enter_the_https_address_of_the_nas_album_if_a",
+      "value": "Enter the HTTPS address of the NAS album. If a password is required after verification, enter the password from your NAS administrator."
+    },
+    {
+      "name": "ui_existing_links_will_stop_working_members_who_already_joined_will",
+      "value": "Existing links will stop working. Members who already joined will keep access."
+    },
+    {
+      "name": "ui_explore_sample_album",
+      "value": "Explore sample album"
+    },
+    {
+      "name": "ui_explore_sample_album_2",
+      "value": "Explore sample album"
+    },
+    {
+      "name": "ui_feedmebro_account",
+      "value": "FeedMeBro account"
+    },
+    {
+      "name": "ui_files",
+      "value": "\nFiles: "
+    },
+    {
+      "name": "ui_finish_selection",
+      "value": "Finish selection"
+    },
+    {
+      "name": "ui_finish_selection_2",
+      "value": "Finish selection"
+    },
+    {
+      "name": "ui_five_characters",
+      "value": "Five characters"
+    },
+    {
+      "name": "ui_for_example_weekend_getaway",
+      "value": "For example, Weekend Getaway"
+    },
+    {
+      "name": "ui_friends_with_an_invitation_link",
+      "value": "Friends with an invitation link"
+    },
+    {
+      "name": "ui_get_invitation_again",
+      "value": "Get invitation again"
+    },
+    {
+      "name": "ui_harbor",
+      "value": "Harbor"
+    },
+    {
+      "name": "ui_harbor_film",
+      "value": "Harbor film"
+    },
+    {
+      "name": "ui_how_members_join",
+      "value": "How members join"
+    },
+    {
+      "name": "ui_https_album_service_address",
+      "value": "HTTPS album service address"
+    },
+    {
+      "name": "ui_if_all_devices_with_keys_are_lost_encrypted_photos_cannot",
+      "value": "If all devices with keys are lost, encrypted photos cannot be recovered."
+    },
+    {
+      "name": "ui_ignore",
+      "value": "Ignore"
+    },
+    {
+      "name": "ui_inclusive",
+      "value": " inclusive"
+    },
+    {
+      "name": "ui_incompatible_service",
+      "value": "Incompatible service"
+    },
+    {
+      "name": "ui_incomplete_encrypted_data",
+      "value": "Incomplete encrypted data"
+    },
+    {
+      "name": "ui_incomplete_service_information",
+      "value": "Incomplete service information"
+    },
+    {
+      "name": "ui_incorrect_service_connection_password",
+      "value": "Incorrect service connection password"
+    },
+    {
+      "name": "ui_info",
+      "value": "Info"
+    },
+    {
+      "name": "ui_insufficient_member_permissions",
+      "value": "Insufficient member permissions"
+    },
+    {
+      "name": "ui_invalid_address",
+      "value": "Invalid address"
+    },
+    {
+      "name": "ui_invalid_album_key",
+      "value": "Invalid album key"
+    },
+    {
+      "name": "ui_invalid_album_key_identifier",
+      "value": "Invalid album key identifier"
+    },
+    {
+      "name": "ui_invalid_album_manifest",
+      "value": "Invalid album manifest"
+    },
+    {
+      "name": "ui_invalid_album_response",
+      "value": "Invalid album response"
+    },
+    {
+      "name": "ui_invalid_album_sign_in_credentials",
+      "value": "Invalid album sign-in credentials"
+    },
+    {
+      "name": "ui_invalid_chunk_size",
+      "value": "Invalid chunk size"
+    },
+    {
+      "name": "ui_invalid_confirmation_try_again",
+      "value": "Invalid confirmation. Try again"
+    },
+    {
+      "name": "ui_invalid_deletion_target",
+      "value": "Invalid deletion target"
+    },
+    {
+      "name": "ui_invalid_device_authorization_envelope",
+      "value": "Invalid device authorization envelope"
+    },
+    {
+      "name": "ui_invalid_device_code_format",
+      "value": "Invalid device code format"
+    },
+    {
+      "name": "ui_invalid_device_public_key",
+      "value": "Invalid device public key"
+    },
+    {
+      "name": "ui_invalid_device_signature_format",
+      "value": "Invalid device signature format"
+    },
+    {
+      "name": "ui_invalid_encrypted_media_length",
+      "value": "Invalid encrypted media length"
+    },
+    {
+      "name": "ui_invalid_file_name",
+      "value": "Invalid file name"
+    },
+    {
+      "name": "ui_invalid_original_manifest",
+      "value": "Invalid original manifest"
+    },
+    {
+      "name": "ui_invalid_personal_sign_in_code_format",
+      "value": "Invalid personal sign-in code format"
+    },
+    {
+      "name": "ui_invalid_platform_device_key_format",
+      "value": "Invalid platform device key format"
+    },
+    {
+      "name": "ui_invalid_request_list",
+      "value": "Invalid request list"
+    },
+    {
+      "name": "ui_invalid_service_response",
+      "value": "Invalid service response"
+    },
+    {
+      "name": "ui_invitation_expires",
+      "value": "Invitation expires"
+    },
+    {
+      "name": "ui_invitation_link_expiry",
+      "value": "Invitation link expiry"
+    },
+    {
+      "name": "ui_invitation_settings",
+      "value": "Invitation settings"
+    },
+    {
+      "name": "ui_invitations",
+      "value": "\nInvitations: "
+    },
+    {
+      "name": "ui_invite_to_take_ownership",
+      "value": "Invite to take ownership"
+    },
+    {
+      "name": "ui_item_information",
+      "value": "Item information"
+    },
+    {
+      "name": "ui_items",
+      "value": " items"
+    },
+    {
+      "name": "ui_items_in_progress",
+      "value": "Items in progress"
+    },
+    {
+      "name": "ui_join",
+      "value": "Join"
+    },
+    {
+      "name": "ui_join_album",
+      "value": "Join album"
+    },
+    {
+      "name": "ui_join_directly",
+      "value": "Join directly"
+    },
+    {
+      "name": "ui_join_the_twelve_official_service",
+      "value": "Join the Twelve official service"
+    },
+    {
+      "name": "ui_join_with_a_link",
+      "value": "Join with a link"
+    },
+    {
+      "name": "ui_leave",
+      "value": "Leave “"
+    },
+    {
+      "name": "ui_leave_album",
+      "value": "Leave album"
+    },
+    {
+      "name": "ui_leave_this_service",
+      "value": "Leave this service"
+    },
+    {
+      "name": "ui_link_copied",
+      "value": "Link copied"
+    },
+    {
+      "name": "ui_link_this_service_to_the_current_account",
+      "value": "Link this service to the current account"
+    },
+    {
+      "name": "ui_live_photo",
+      "value": "Live Photo"
+    },
+    {
+      "name": "ui_live_photo_touch_and_hold_to_play",
+      "value": "Live Photo, touch and hold to play"
+    },
+    {
+      "name": "ui_live_photo_video_exceeds_the_size_limit",
+      "value": "Live Photo video exceeds the size limit"
+    },
+    {
+      "name": "ui_loading_original",
+      "value": "Loading original"
+    },
+    {
+      "name": "ui_make_co_manager",
+      "value": "Make co-manager"
+    },
+    {
+      "name": "ui_manage",
+      "value": "Manage"
+    },
+    {
+      "name": "ui_manage_this_service",
+      "value": "Manage this service"
+    },
+    {
+      "name": "ui_management",
+      "value": "Management"
+    },
+    {
+      "name": "ui_me",
+      "value": "Me"
+    },
+    {
+      "name": "ui_member_2",
+      "value": "Member: "
+    },
+    {
+      "name": "ui_members",
+      "value": "Members · "
+    },
+    {
+      "name": "ui_members_downloading",
+      "value": "Members downloading"
+    },
+    {
+      "name": "ui_membership_changed_confirm_again",
+      "value": "Membership changed. Confirm again."
+    },
+    {
+      "name": "ui_message_to_the_administrator_optional",
+      "value": "Message to the administrator (optional)"
+    },
+    {
+      "name": "ui_missing_download_ticket",
+      "value": "Missing download ticket"
+    },
+    {
+      "name": "ui_missing_live_photo_video",
+      "value": "Missing Live Photo video"
+    },
+    {
+      "name": "ui_missing_upload_ticket",
+      "value": "Missing upload ticket"
+    },
+    {
+      "name": "ui_more_actions",
+      "value": "More actions"
+    },
+    {
+      "name": "ui_my_albums",
+      "value": "My albums"
+    },
+    {
+      "name": "ui_my_role",
+      "value": "My role"
+    },
+    {
+      "name": "ui_never_expires",
+      "value": "Never expires"
+    },
+    {
+      "name": "ui_new_album_capacity_mib",
+      "value": "New album capacity (MiB)"
+    },
+    {
+      "name": "ui_new_invitation_link_created",
+      "value": "New invitation link created"
+    },
+    {
+      "name": "ui_no_device_code_found_scan_again",
+      "value": "No device code found. Scan again"
+    },
+    {
+      "name": "ui_no_device_invitation_code_found_enter_it_manually",
+      "value": "No device invitation code found. Enter it manually."
+    },
+    {
+      "name": "ui_no_invitation_found_you_can_still_join_with_a_link",
+      "value": "No invitation found. You can still join with a link."
+    },
+    {
+      "name": "ui_no_photos_yet",
+      "value": "No photos yet"
+    },
+    {
+      "name": "ui_no_service_code_found_scan_the_administrators_code_or_enter",
+      "value": "No service code found. Scan the administrator’s code or enter the address manually."
+    },
+    {
+      "name": "ui_not_selected",
+      "value": "Not selected"
+    },
+    {
+      "name": "ui_not_selected_2",
+      "value": ", not selected"
+    },
+    {
+      "name": "ui_off",
+      "value": "Off"
+    },
+    {
+      "name": "ui_official_device_registration_is_temporarily_unavailable_try_again_later",
+      "value": "Official device registration is temporarily unavailable. Try again later."
+    },
+    {
+      "name": "ui_official_invitation_code",
+      "value": "Official invitation code"
+    },
+    {
+      "name": "ui_ok",
+      "value": "OK"
+    },
+    {
+      "name": "ui_on",
+      "value": "On"
+    },
+    {
+      "name": "ui_only_administrators_can_create_albums_on_this_service",
+      "value": "Only administrators can create albums on this service"
+    },
+    {
+      "name": "ui_only_future_uploads_will_be_encrypted_existing_files_stay_as",
+      "value": "Only future uploads will be encrypted. Existing files stay as they are. Encryption cannot be turned off."
+    },
+    {
+      "name": "ui_only_service_administrators_can_create_albums",
+      "value": "Only service administrators can create albums"
+    },
+    {
+      "name": "ui_open_quote",
+      "value": "“"
+    },
+    {
+      "name": "ui_open_received_album_invitation",
+      "value": "Open received album invitation"
+    },
+    {
+      "name": "ui_original_download_limit",
+      "value": "Original download limit"
+    },
+    {
+      "name": "ui_original_file_length_changed",
+      "value": "Original file length changed"
+    },
+    {
+      "name": "ui_other_members_will_keep_access",
+      "value": "”? Other members will keep access."
+    },
+    {
+      "name": "ui_owned_by_me",
+      "value": "Owned by me"
+    },
+    {
+      "name": "ui_owner",
+      "value": "Owner"
+    },
+    {
+      "name": "ui_paired_video_2",
+      "value": "\nPaired video: "
+    },
+    {
+      "name": "ui_paste_account_sign_in_code",
+      "value": "Paste account sign-in code"
+    },
+    {
+      "name": "ui_paste_the_https_album_invitation_link_for_this_service_a",
+      "value": "Paste the HTTPS album invitation link for this service. A device invitation code cannot be used here."
+    },
+    {
+      "name": "ui_pause_new_invitations",
+      "value": "Pause new invitations"
+    },
+    {
+      "name": "ui_pending_requests",
+      "value": "Pending requests · "
+    },
+    {
+      "name": "ui_pending_requests_2",
+      "value": " pending requests"
+    },
+    {
+      "name": "ui_per_album",
+      "value": "Per album"
+    },
+    {
+      "name": "ui_per_album_1_128",
+      "value": "Per album (1–128)"
+    },
+    {
+      "name": "ui_per_live_photo",
+      "value": "Per Live Photo"
+    },
+    {
+      "name": "ui_per_member",
+      "value": "Per member"
+    },
+    {
+      "name": "ui_per_photo",
+      "value": "Per photo"
+    },
+    {
+      "name": "ui_per_video",
+      "value": "Per video"
+    },
+    {
+      "name": "ui_period",
+      "value": "."
+    },
+    {
+      "name": "ui_permanently_everyone_including_you_will_lose_access",
+      "value": "” permanently? Everyone, including you, will lose access."
+    },
+    {
+      "name": "ui_permission_to_save_live_photos_was_not_granted",
+      "value": "Permission to save Live Photos was not granted"
+    },
+    {
+      "name": "ui_permission_to_save_to_the_gallery_was_not_granted",
+      "value": "Permission to save to the gallery was not granted"
+    },
+    {
+      "name": "ui_permission_to_save_to_the_system_gallery_was_not_granted",
+      "value": "Permission to save to the system gallery was not granted"
+    },
+    {
+      "name": "ui_personal_sign_in_code",
+      "value": "Personal sign-in code"
+    },
+    {
+      "name": "ui_phone_number_with_country_code_3",
+      "value": "Phone number with country code"
+    },
+    {
+      "name": "ui_photo",
+      "value": "Photo"
+    },
+    {
+      "name": "ui_photos",
+      "value": " photos"
+    },
+    {
+      "name": "ui_photos_and_videos_will_appear_here_when_friends_upload_them",
+      "value": "Photos and videos will appear here when friends upload them."
+    },
+    {
+      "name": "ui_play_live_photo",
+      "value": "Play Live Photo"
+    },
+    {
+      "name": "ui_play_original_video",
+      "value": "Play original video"
+    },
+    {
+      "name": "ui_playback_count",
+      "value": "Playback count: "
+    },
+    {
+      "name": "ui_preparing_download",
+      "value": "Preparing download"
+    },
+    {
+      "name": "ui_preparing_upload",
+      "value": "Preparing upload"
+    },
+    {
+      "name": "ui_preview_only",
+      "value": "Preview only"
+    },
+    {
+      "name": "ui_preview_only_2",
+      "value": "Preview only"
+    },
+    {
+      "name": "ui_refresh_albums",
+      "value": "Refresh albums"
+    },
+    {
+      "name": "ui_reload",
+      "value": "Reload"
+    },
+    {
+      "name": "ui_reload_album_2",
+      "value": "Reload album"
+    },
+    {
+      "name": "ui_reload_photos",
+      "value": "Reload photos"
+    },
+    {
+      "name": "ui_remaining_uploads_stopped",
+      "value": "Remaining uploads stopped"
+    },
+    {
+      "name": "ui_remove_2",
+      "value": "Remove"
+    },
+    {
+      "name": "ui_remove_co_manager_role",
+      "value": "Remove co-manager role"
+    },
+    {
+      "name": "ui_remove_member",
+      "value": "Remove member"
+    },
+    {
+      "name": "ui_remove_member_2",
+      "value": "Remove member?"
+    },
+    {
+      "name": "ui_removed_from_album",
+      "value": "Removed from album"
+    },
+    {
+      "name": "ui_repeated_pagination_cursor",
+      "value": "Repeated pagination cursor"
+    },
+    {
+      "name": "ui_request_declined",
+      "value": "Request declined"
+    },
+    {
+      "name": "ui_request_failed",
+      "value": "Request failed ("
+    },
+    {
+      "name": "ui_request_to_join",
+      "value": "Request to join"
+    },
+    {
+      "name": "ui_request_to_join_album",
+      "value": "Request to join album"
+    },
+    {
+      "name": "ui_require_my_approval",
+      "value": "Require my approval"
+    },
+    {
+      "name": "ui_reserved",
+      "value": "Reserved: "
+    },
+    {
+      "name": "ui_reserved_for_uploads",
+      "value": "Reserved for uploads"
+    },
+    {
+      "name": "ui_reset",
+      "value": "Reset"
+    },
+    {
+      "name": "ui_reset_invitation_link",
+      "value": "Reset invitation link?"
+    },
+    {
+      "name": "ui_reset_invitation_link_2",
+      "value": "Reset invitation link"
+    },
+    {
+      "name": "ui_resource_limits",
+      "value": "Resource limits"
+    },
+    {
+      "name": "ui_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "ui_retry_failed_items",
+      "value": "Retry failed items ("
+    },
+    {
+      "name": "ui_retry_remaining",
+      "value": "Retry remaining "
+    },
+    {
+      "name": "ui_retry_remaining_uploads",
+      "value": "Retry remaining uploads"
+    },
+    {
+      "name": "ui_return_to_the_service_selection_screen",
+      "value": "Return to the service selection screen."
+    },
+    {
+      "name": "ui_ridgeline",
+      "value": "Ridgeline"
+    },
+    {
+      "name": "ui_save",
+      "value": "Save"
+    },
+    {
+      "name": "ui_save_download_limit",
+      "value": "Save download limit"
+    },
+    {
+      "name": "ui_save_limits",
+      "value": "Save limits"
+    },
+    {
+      "name": "ui_save_live_photo_to_gallery",
+      "value": "Save Live Photo to gallery"
+    },
+    {
+      "name": "ui_save_selected",
+      "value": "Save selected ("
+    },
+    {
+      "name": "ui_save_settings",
+      "value": "Save settings"
+    },
+    {
+      "name": "ui_save_to_photos",
+      "value": "Save to Photos"
+    },
+    {
+      "name": "ui_saved",
+      "value": "Saved"
+    },
+    {
+      "name": "ui_saved_2",
+      "value": "Saved "
+    },
+    {
+      "name": "ui_saved_3",
+      "value": "Saved: "
+    },
+    {
+      "name": "ui_saved_this_time",
+      "value": "Saved this time: "
+    },
+    {
+      "name": "ui_saved_to_photos",
+      "value": "Saved to Photos"
+    },
+    {
+      "name": "ui_saved_to_system_gallery",
+      "value": "Saved to system gallery"
+    },
+    {
+      "name": "ui_saving_this_item_is_not_allowed",
+      "value": "Saving this item is not allowed"
+    },
+    {
+      "name": "ui_saving_to_gallery",
+      "value": "Saving to gallery"
+    },
+    {
+      "name": "ui_scan_device_invitation_code",
+      "value": "Scan device invitation code"
+    },
+    {
+      "name": "ui_scan_the_album_qr_code_from_your_administrator",
+      "value": "Scan the album QR code from your administrator"
+    },
+    {
+      "name": "ui_scan_to_authorize_a_device",
+      "value": "Scan to authorize a device"
+    },
+    {
+      "name": "ui_scan_to_connect",
+      "value": "Scan to connect"
+    },
+    {
+      "name": "ui_scan_to_join",
+      "value": "Scan to join"
+    },
+    {
+      "name": "ui_scan_with_your_camera_to_open_the_album_invitation",
+      "value": "Scan with your camera to open the album invitation"
+    },
+    {
+      "name": "ui_seconds",
+      "value": " seconds."
+    },
+    {
+      "name": "ui_security",
+      "value": "Security"
+    },
+    {
+      "name": "ui_select",
+      "value": "Select"
+    },
+    {
+      "name": "ui_select_all",
+      "value": "Select all"
+    },
+    {
+      "name": "ui_select_photos_and_videos",
+      "value": "Select photos and videos"
+    },
+    {
+      "name": "ui_select_the_original_photo_to_upload",
+      "value": "Select the original photo to upload"
+    },
+    {
+      "name": "ui_selected",
+      "value": "Selected: "
+    },
+    {
+      "name": "ui_selected_2",
+      "value": "Selected"
+    },
+    {
+      "name": "ui_selected_3",
+      "value": ", selected"
+    },
+    {
+      "name": "ui_self_hosted_account",
+      "value": "Self-hosted account"
+    },
+    {
+      "name": "ui_self_hosted_cloudflare_service",
+      "value": "Self-hosted Cloudflare service"
+    },
+    {
+      "name": "ui_send_sms_code",
+      "value": "Send SMS code"
+    },
+    {
+      "name": "ui_send_verification_code",
+      "value": "Send verification code"
+    },
+    {
+      "name": "ui_service_connection_code",
+      "value": "Service connection code"
+    },
+    {
+      "name": "ui_service_connection_password",
+      "value": "Service connection password"
+    },
+    {
+      "name": "ui_service_did_not_respond",
+      "value": "Service did not respond"
+    },
+    {
+      "name": "ui_service_limit_2",
+      "value": "Service limit"
+    },
+    {
+      "name": "ui_service_name",
+      "value": "Service name"
+    },
+    {
+      "name": "ui_service_settings",
+      "value": "Service settings"
+    },
+    {
+      "name": "ui_service_settings_saved",
+      "value": "Service settings saved"
+    },
+    {
+      "name": "ui_settings_saved",
+      "value": "Settings saved"
+    },
+    {
+      "name": "ui_share_2",
+      "value": "Share"
+    },
+    {
+      "name": "ui_share_album",
+      "value": "Share album"
+    },
+    {
+      "name": "ui_share_connection_link",
+      "value": "Share connection link"
+    },
+    {
+      "name": "ui_share_original",
+      "value": "Share original"
+    },
+    {
+      "name": "ui_share_service_connection_code",
+      "value": "Share service connection code"
+    },
+    {
+      "name": "ui_shared_with_me",
+      "value": "Shared with me"
+    },
+    {
+      "name": "ui_sharing_did_not_finish_try_again",
+      "value": "Sharing did not finish. Try again."
+    },
+    {
+      "name": "ui_show_device_code",
+      "value": "Show device code"
+    },
+    {
+      "name": "ui_show_the_album_owner_your_device_code_in_person",
+      "value": "Show the album owner your device code in person."
+    },
+    {
+      "name": "ui_sign_in_and_connect",
+      "value": "Sign in and connect"
+    },
+    {
+      "name": "ui_sign_in_or_ticket_expired",
+      "value": "Sign-in or ticket expired"
+    },
+    {
+      "name": "ui_sign_in_to_a_self_hosted_account",
+      "value": "Sign in to a self-hosted account"
+    },
+    {
+      "name": "ui_sign_out_of_this_service",
+      "value": "Sign out of this service"
+    },
+    {
+      "name": "ui_simultaneous_download_limits",
+      "value": "Simultaneous download limits"
+    },
+    {
+      "name": "ui_six_digit_code",
+      "value": "Six-digit code"
+    },
+    {
+      "name": "ui_sms_verification_code",
+      "value": "SMS verification code"
+    },
+    {
+      "name": "ui_still_waiting_for",
+      "value": "Still waiting for "
+    },
+    {
+      "name": "ui_stop_remaining_downloads",
+      "value": "Stop remaining downloads"
+    },
+    {
+      "name": "ui_stop_remaining_uploads",
+      "value": "Stop remaining uploads"
+    },
+    {
+      "name": "ui_stop_waiting",
+      "value": "Stop waiting"
+    },
+    {
+      "name": "ui_stopped_previously_saved_originals_are_safe",
+      "value": "Stopped. Previously saved originals are safe"
+    },
+    {
+      "name": "ui_stopping_download",
+      "value": "Stopping download"
+    },
+    {
+      "name": "ui_stopping_upload",
+      "value": "Stopping upload"
+    },
+    {
+      "name": "ui_storage_and_uploads",
+      "value": "Storage and uploads"
+    },
+    {
+      "name": "ui_storage_usage",
+      "value": "Storage usage"
+    },
+    {
+      "name": "ui_sunset",
+      "value": "Sunset"
+    },
+    {
+      "name": "ui_switch",
+      "value": "Switch"
+    },
+    {
+      "name": "ui_switch_album_service",
+      "value": "Switch album service"
+    },
+    {
+      "name": "ui_switch_album_service_2",
+      "value": "Switch album service?"
+    },
+    {
+      "name": "ui_switch_to_the_service_that_issued_this_invitation_first",
+      "value": "Switch to the service that issued this invitation first"
+    },
+    {
+      "name": "ui_tap_the_plus_button_in_the_top_right_to_add",
+      "value": "Tap the plus button in the top right to add your first photo or video."
+    },
+    {
+      "name": "ui_the_account_service_must_use_an_https_origin",
+      "value": "The account service must use an HTTPS origin"
+    },
+    {
+      "name": "ui_the_administrator_has_paused_invitations",
+      "value": "The administrator has paused invitations."
+    },
+    {
+      "name": "ui_the_album_limit_must_be_a_whole_number_from_1",
+      "value": "The album limit must be a whole number from 1 to 128. The member limit must be between 1 and the album limit."
+    },
+    {
+      "name": "ui_the_album_owner_needs_to_authorize_this_device",
+      "value": "The album owner needs to authorize this device"
+    },
+    {
+      "name": "ui_the_authorized_key_does_not_match_the_album",
+      "value": "The authorized key does not match the album"
+    },
+    {
+      "name": "ui_the_device_did_not_return_key_attestation",
+      "value": "The device did not return key attestation"
+    },
+    {
+      "name": "ui_the_device_invitation_code_is_invalid_expired_or_already_used",
+      "value": "The device invitation code is invalid, expired or already used."
+    },
+    {
+      "name": "ui_the_device_verification_challenge_is_invalid_or_expired",
+      "value": "The device verification challenge is invalid or expired"
+    },
+    {
+      "name": "ui_the_download_service_is_busy_try_again_later",
+      "value": "The download service is busy. Try again later"
+    },
+    {
+      "name": "ui_the_gallery_did_not_finish_saving_try_again",
+      "value": "The gallery did not finish saving. Try again"
+    },
+    {
+      "name": "ui_the_gallery_does_not_support_saving_this_format",
+      "value": "The gallery does not support saving this format"
+    },
+    {
+      "name": "ui_the_local_key_does_not_match_the_album",
+      "value": "The local key does not match the album"
+    },
+    {
+      "name": "ui_the_media_key_does_not_match_the_album",
+      "value": "The media key does not match the album"
+    },
+    {
+      "name": "ui_the_official_service_does_not_support_legacy_device_registration",
+      "value": "The official service does not support legacy device registration."
+    },
+    {
+      "name": "ui_the_official_service_is_not_accepting_five_character_invitation_codes",
+      "value": "The official service is not accepting five-character invitation codes yet"
+    },
+    {
+      "name": "ui_the_official_service_is_not_accepting_five_character_invitations_yet",
+      "value": "The official service is not accepting five-character invitations yet. Try again later."
+    },
+    {
+      "name": "ui_the_original_failed_size_or_sha_256_verification_and_was",
+      "value": "The original failed size or SHA-256 verification and was not saved"
+    },
+    {
+      "name": "ui_the_original_is_empty_or_exceeds_the_service_size_limit",
+      "value": "The original is empty or exceeds the service size limit"
+    },
+    {
+      "name": "ui_the_photo_or_delete_permissions_changed_confirm_again",
+      "value": "The photo or delete permissions changed. Confirm again."
+    },
+    {
+      "name": "ui_the_service_did_not_confirm_device_verification",
+      "value": "The service did not confirm device verification"
+    },
+    {
+      "name": "ui_the_service_did_not_confirm_harmonyos_device_registration",
+      "value": "The service did not confirm HarmonyOS device registration."
+    },
+    {
+      "name": "ui_the_service_did_not_confirm_harmonyos_device_registration_2",
+      "value": "The service did not confirm HarmonyOS device registration"
+    },
+    {
+      "name": "ui_the_service_did_not_confirm_the_encryption_status_reload_it",
+      "value": "The service did not confirm the encryption status. Reload it."
+    },
+    {
+      "name": "ui_the_service_has_not_enabled_device_attestation",
+      "value": "The service has not enabled device attestation"
+    },
+    {
+      "name": "ui_the_service_is_temporarily_unable_to_accept_new_devices",
+      "value": "The service is temporarily unable to accept new devices."
+    },
+    {
+      "name": "ui_the_system_cannot_play_this_live_photo",
+      "value": "The system cannot play this Live Photo"
+    },
+    {
+      "name": "ui_the_system_cannot_play_this_video",
+      "value": "The system cannot play this video"
+    },
+    {
+      "name": "ui_the_system_gallery_could_not_save_this_live_photo",
+      "value": "The system gallery could not save this Live Photo"
+    },
+    {
+      "name": "ui_these",
+      "value": "these "
+    },
+    {
+      "name": "ui_this_account_does_not_have_permission_to_manage_the_service",
+      "value": "This account does not have permission to manage the service."
+    },
+    {
+      "name": "ui_this_confirmation_expired_confirm_again",
+      "value": "This confirmation expired. Confirm again."
+    },
+    {
+      "name": "ui_this_confirmation_has_expired",
+      "value": "This confirmation has expired."
+    },
+    {
+      "name": "ui_this_device",
+      "value": "This device"
+    },
+    {
+      "name": "ui_this_device_code_does_not_match_the_album_or_key",
+      "value": "This device code does not match the album or key"
+    },
+    {
+      "name": "ui_this_device_code_has_expired_generate_a_new_one",
+      "value": "This device code has expired. Generate a new one."
+    },
+    {
+      "name": "ui_this_device_has_no_album_key_yet",
+      "value": "This device has no album key yet"
+    },
+    {
+      "name": "ui_this_device_is_already_registered_use_the_original_invitation_code",
+      "value": "This device is already registered. Use the original invitation code."
+    },
+    {
+      "name": "ui_this_device_is_authorized",
+      "value": "This device is authorized."
+    },
+    {
+      "name": "ui_this_device_needs_a_five_character_invitation_code_to_join",
+      "value": "This device needs a five-character invitation code to join the official service."
+    },
+    {
+      "name": "ui_this_device_needs_an_invitation_code",
+      "value": "This device needs an invitation code"
+    },
+    {
+      "name": "ui_this_device_will_be_able_to_decrypt_photos_it_has",
+      "value": "This device will be able to decrypt photos it has access to."
+    },
+    {
+      "name": "ui_this_invitation_has_expired_contact_the_album_administrator",
+      "value": "This invitation has expired. Contact the album administrator"
+    },
+    {
+      "name": "ui_this_member_cannot_upload_originals",
+      "value": "This member cannot upload originals"
+    },
+    {
+      "name": "ui_this_qr_code_does_not_contain_a_valid_five_character",
+      "value": "This QR code does not contain a valid five-character device invitation code."
+    },
+    {
+      "name": "ui_this_qr_code_does_not_match_the_album_or_key",
+      "value": "This QR code does not match the album or key"
+    },
+    {
+      "name": "ui_this_service_does_not_provide_an_album_encryption_status_endpoint",
+      "value": "This service does not provide an album encryption status endpoint."
+    },
+    {
+      "name": "ui_this_service_does_not_support_account_authentication",
+      "value": "This service does not support account authentication"
+    },
+    {
+      "name": "ui_this_service_does_not_support_join_requests",
+      "value": "This service does not support join requests"
+    },
+    {
+      "name": "ui_this_service_or_system_version_cannot_create_encrypted_albums",
+      "value": "This service or system version cannot create encrypted albums"
+    },
+    {
+      "name": "ui_this_system_version_cannot_send_or_receive_device_authorization_codes",
+      "value": "This system version cannot send or receive device authorization codes."
+    },
+    {
+      "name": "ui_too_many_attempts_try_again_in",
+      "value": "Too many attempts. Try again in "
+    },
+    {
+      "name": "ui_total",
+      "value": "Total: "
+    },
+    {
+      "name": "ui_turn_on_encryption",
+      "value": "Turn on encryption"
+    },
+    {
+      "name": "ui_twelve",
+      "value": "Twelve"
+    },
+    {
+      "name": "ui_twelve_album_invitation",
+      "value": "Twelve album invitation"
+    },
+    {
+      "name": "ui_twelve_official_service",
+      "value": "Twelve official service"
+    },
+    {
+      "name": "ui_twelve_service_connection_code",
+      "value": "Twelve service connection code"
+    },
+    {
+      "name": "ui_unencrypted",
+      "value": "Unencrypted"
+    },
+    {
+      "name": "ui_unexpected_encrypted_output_length",
+      "value": "Unexpected encrypted output length"
+    },
+    {
+      "name": "ui_unexpected_service_response_try_again",
+      "value": "Unexpected service response. Try again."
+    },
+    {
+      "name": "ui_unsupported_live_photo_video_format",
+      "value": "Unsupported Live Photo video format"
+    },
+    {
+      "name": "ui_unsupported_original_file_name_or_format",
+      "value": "Unsupported original file name or format"
+    },
+    {
+      "name": "ui_unsupported_sign_in_method",
+      "value": "Unsupported sign-in method"
+    },
+    {
+      "name": "ui_upload_complete",
+      "value": "Upload complete"
+    },
+    {
+      "name": "ui_upload_confirmations",
+      "value": " upload confirmations"
+    },
+    {
+      "name": "ui_upload_limits_mib",
+      "value": "Upload limits (MiB)"
+    },
+    {
+      "name": "ui_uploaded",
+      "value": "Uploaded "
+    },
+    {
+      "name": "ui_uploading",
+      "value": "Uploading"
+    },
+    {
+      "name": "ui_uploads_are_disabled_for_this_album",
+      "value": "Uploads are disabled for this album"
+    },
+    {
+      "name": "ui_use_existing_access",
+      "value": "Use existing access"
+    },
+    {
+      "name": "ui_use_the_connection_password_provided_by_the_nas_operator_it",
+      "value": "Use the connection password provided by the NAS operator. It is separate from your account password. You still need an invitation or album membership after connecting."
+    },
+    {
+      "name": "ui_use_this_service",
+      "value": "Use this service"
+    },
+    {
+      "name": "ui_verification_code_sent",
+      "value": "Verification code sent"
+    },
+    {
+      "name": "ui_verification_failed_check_the_https_address_and_your_connection_then",
+      "value": "Verification failed. Check the HTTPS address and your connection, then try again."
+    },
+    {
+      "name": "ui_verify_administrator_identity",
+      "value": "Verify administrator identity"
+    },
+    {
+      "name": "ui_verify_and_confirm",
+      "value": "Verify and confirm"
+    },
+    {
+      "name": "ui_verify_and_connect",
+      "value": "Verify and connect"
+    },
+    {
+      "name": "ui_verify_connection",
+      "value": "Verify connection"
+    },
+    {
+      "name": "ui_verify_device_invitation_code",
+      "value": "Verify device invitation code"
+    },
+    {
+      "name": "ui_verify_service_connection_password",
+      "value": "Verify service connection password"
+    },
+    {
+      "name": "ui_verifying",
+      "value": "Verifying…"
+    },
+    {
+      "name": "ui_verifying_2",
+      "value": "Verifying"
+    },
+    {
+      "name": "ui_verifying_album_and_file_transfer_services",
+      "value": "Verifying album and file transfer services…"
+    },
+    {
+      "name": "ui_video",
+      "value": "Video"
+    },
+    {
+      "name": "ui_video_2",
+      "value": "Video · "
+    },
+    {
+      "name": "ui_view_invitation",
+      "value": "View invitation"
+    },
+    {
+      "name": "ui_view_original_photo",
+      "value": "View original photo"
+    },
+    {
+      "name": "ui_waiting_for_administrator_approval",
+      "value": "Waiting for administrator approval"
+    },
+    {
+      "name": "ui_waiting_for_gallery_confirmation",
+      "value": "Waiting for gallery confirmation"
+    },
+    {
+      "name": "ui_waiting_to_download",
+      "value": "Waiting to download"
+    },
+    {
+      "name": "ui_weekend_postcards_2",
+      "value": "Weekend Postcards"
+    },
+    {
+      "name": "ui_weekend_postcards_3_photos_and_1_short_film",
+      "value": "Weekend Postcards · 3 photos and 1 short film"
+    },
+    {
+      "name": "ui_when_an_administrator_creates_your_self_hosted_account_they_privately",
+      "value": "When an administrator creates your self-hosted account, they privately send you a sign-in code starting with fac_. Paste the entire code and keep it safe."
+    },
+    {
+      "name": "ui_will_lose_access_to",
+      "value": "” will lose access to "
+    },
+    {
+      "name": "ui_will_lose_access_to_this_photo",
+      "value": "” will lose access to this photo."
+    },
+    {
+      "name": "ui_withdraw_transfer_invitation",
+      "value": "Withdraw transfer invitation"
+    },
+    {
+      "name": "ui_you_can_retry_unsaved_items",
+      "value": ". You can retry unsaved items"
+    },
+    {
+      "name": "ui_your_account_cannot_create_albums",
+      "value": "Your account cannot create albums"
+    },
+    {
+      "name": "ui_your_albums_will_appear_here",
+      "value": "Your albums will appear here"
+    },
+    {
+      "name": "ui_your_name",
+      "value": "Your name"
+    },
+    {
+      "name": "ui_your_original_photos_live_photos_and_videos_will_be_stored",
+      "value": "Your original photos, Live Photos and videos will be stored on the service you select."
+    },
+    {
+      "name": "ui_your_permissions_or_membership_have_changed_please_confirm_again",
+      "value": "Your permissions or membership have changed. Please confirm again."
+    },
+    {
+      "name": "ui_welcome",
+      "value": "Welcome to Twelve"
+    },
+    {
+      "name": "ui_join_friends_album",
+      "value": "Join a Friend’s Album"
+    },
+    {
+      "name": "ui_welcome_description",
+      "value": "Keep original photos, Live Photos, and videos together in a shared album with friends."
+    },
+    {
+      "name": "ui_manual_connection",
+      "value": "Connect Manually"
+    },
+    {
+      "name": "ui_manual_hint",
+      "value": "Enter the HTTPS address for the Cloudflare or NAS album service provided by your administrator."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Opt in explicitly: docker compose -f compose.yaml -f compose.public-https.yaml up -d --build
+services:
+  albums:
+    ports:
+      - "${PUBLIC_BIND_ADDRESS:-0.0.0.0}:${PUBLIC_HTTPS_PORT:-8443}:8443/tcp"
+    environment:
+      PUBLIC_TLS_DIR: /run/twelve-tls
+      PUBLIC_TLS_HOST: "0.0.0.0"
+      PUBLIC_TLS_PORT: "8443"
+    volumes:
+      - type: bind
+        source: ${PUBLIC_CERT_DIR:?Set PUBLIC_CERT_DIR to a directory containing fullchain.pem and privkey.pem}
+        target: /run/twelve-tls
+        read_only: true
+        bind:
+          create_host_path: false

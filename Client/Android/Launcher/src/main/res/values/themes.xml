@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TwelveWindow" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/album_welcome</item>
+        <item name="android:colorAccent">@color/album_accent</item>
+    </style>
+</resources>

@@ -1,0 +1,18 @@
+{
+  "paper": ["#F9ECE3", "#241D19"],
+  "panel": ["#FFF7EF", "#332923"],
+  "surface_low": ["#F5E5D7", "#2C231E"],
+  "surface_high": ["#EED7C3", "#40332B"],
+  "ink": ["#352820", "#F9ECE3"],
+  "muted": ["#695446", "#D6BFAF"],
+  "accent": ["#795032", "#F1C5A2"],
+  "on_accent": ["#FFF7EF", "#35251B"],
+  "tonal": ["#F3D9C2", "#513B2B"],
+  "on_tonal": ["#523823", "#F9DFC9"],
+  "outline": ["#8D7360", "#B79A83"],
+  "download": ["#206831", "#78D88A"],
+  "error": ["#A4252C", "#FFB3B8"],
+  "on_error": ["#FFFFFF", "#570D19"],
+  "error_panel": ["#FFE0DF", "#621B24"],
+  "welcome": ["#F9ECE3", "#000000"]
+}

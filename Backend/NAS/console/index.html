@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾贰 · NAS 管理室</title><link rel="stylesheet" href="/console.css"><script src="/console.js" defer></script>
+<header><b>拾贰</b> / NAS 管理室 <button id="logout" hidden>退出</button></header>
+<main><section id="gate"><h1>管理此 NAS</h1><p>使用本实例的管理员通行密钥。好友账号不能登录此处。</p>
+<button id="login">使用通行密钥登录</button><details><summary>首次设置</summary><label>终端签发的单次引导码<input id="code" type="password" autocomplete="off"></label><button id="register">登记管理员通行密钥</button></details></section>
+<section id="library" hidden><button id="site-open">服务、身份与邀请码</button><h1>全部相册</h1>
+<form id="search"><label>按名称或 ID 搜索<input id="query" maxlength="120" type="search"></label><button>搜索</button></form>
+<div id="rows"></div><nav><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></nav></section>
+<section id="site" hidden><button id="site-back">返回全部相册</button><h1>服务管理</h1><div id="site-settings"></div><div id="site-identities"></div><div id="site-invites"></div><output id="site-secret" aria-live="polite"></output></section>
+<section id="album" hidden><button id="back">返回全部相册</button><article id="record"></article></section>
+<p id="status" role="status" aria-live="polite"></p></main></html>

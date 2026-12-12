@@ -1,0 +1,43 @@
+{
+  "name": "twelve",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "Backend/NAS"
+  ],
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "test": "node --test Tests/*.test.mjs Backend/Auth/tests/*.test.mjs Backend/NAS/tests/*.test.mjs",
+    "deploy": "node Deploy/Cloud/SelfHosted/deploy.mjs"
+  },
+  "dependencies": {
+    "@peculiar/asn1-android": "2.11.1",
+    "@peculiar/asn1-schema": "2.11.1",
+    "asn1js": "3.1.0",
+    "hono": "4.12.14",
+    "jose": "5.10.0",
+    "pkijs": "3.4.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "miniflare": "4.20260526.0",
+    "wrangler": "4.95.0",
+    "ws": "8.20.1"
+  },
+  "cloudflare": {
+    "bindings": {
+      "ALBUM_ZONE": {
+        "description": "填入此账户中已激活的域名，确保 albums、files 和 admin 子域名均空闲。"
+      },
+      "ADMIN_PASSWORD": {
+        "description": "生成并保存 64 位小写十六进制随机密码。"
+      },
+      "CLOUDSTORAGE_TRANSFER_SECRET": {
+        "description": "单独生成另一组 64 位小写十六进制随机字符。"
+      }
+    }
+  }
+}

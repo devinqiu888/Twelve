@@ -1,0 +1,21 @@
+<view wx:if="{{official}}" class="screen">
+  <view class="title">加入官方相册</view>
+  <input placeholder="官方相册邀请链接" value="{{input}}" bindinput="editInvitation" />
+  <view class="muted">在 拾贰 App 中打开邀请，可加入相册或提交申请。</view>
+  <button class="primary" bindtap="copyInvitation">复制邀请链接</button>
+  <view class="muted">{{message}}</view>
+</view>
+<view wx:else class="screen">
+  <view class="title">加入好友的相册</view>
+  <view class="muted">粘贴官方相册邀请链接，进入官方服务后可继续加入。</view>
+  <input placeholder="官方相册邀请链接" value="{{input}}" bindinput="editInvitation" />
+  <button class="primary" bindtap="continueOfficial">继续官方相册邀请</button>
+  <view class="muted">{{message}}</view>
+  <view class="section">
+    <view class="heading">已有 拾贰 App</view>
+    <view class="muted">在 App 首页可用「扫码连接」扫描邀请二维码。进入相册列表后，打开「添加相册」，选择「扫码加入」或「通过链接加入」。按 App 的提示连接发出邀请的服务，再加入相册或提交申请。</view>
+  </view>
+  <view class="section guide">
+    <button id="invitation-app-guide" class="primary" bindtap="showAppGuide">下载 App 指引</button>
+  </view>
+</view>

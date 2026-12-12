@@ -1,0 +1,21 @@
+<resources>
+    <string name="original_view">查看原图</string>
+    <string name="original_play">播放原视频</string>
+    <string name="original_share">分享原件</string>
+    <string name="original_save">保存原件</string>
+    <string name="original_saved">已保存</string>
+    <string name="original_preview_only">仅可预览</string>
+    <string name="original_info">信息</string>
+    <string name="original_loading">正在下载原件</string>
+    <string name="original_wait">等待下载名额</string>
+    <string name="original_failed">无法打开原件，请重试。</string>
+    <string name="original_photo">照片</string>
+    <string name="original_video">视频</string>
+    <string name="original_live">实况照片</string>
+    <string name="original_size">原件大小</string>
+    <string name="original_date">添加时间</string>
+    <string name="original_pair_play">播放实况照片</string>
+    <string name="original_pair_info">配对视频</string>
+    <string name="original_pair_size">配对视频大小</string>
+    <string name="original_pair_save">保存到图库时会合成一张动态照片；分享原件会保留原图和配对视频。</string>
+</resources>
