@@ -24,24 +24,26 @@ internal fun AlbumAccountLoginView(vm: AlbumLibrary, s: Instance) {
             Text(s.description,Modifier.fillMaxWidth().padding(14.dp),style=MaterialTheme.typography.bodyMedium)
         }
         if (vm.pendingInvitation != null) AlbumNotice(L10n.text(R.string.official_invitation_pending))
-        if(vm.stage=="admit") {
-            DeviceAdmissionView(vm, s)
-        } else if (vm.stage == "password") {
-            SecretField(L10n.text(R.string.ui_service_connection_password), password, { password = it }, !vm.busy)
-            Button({ vm.unlockConnection(password) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
-                enabled = !vm.busy && password.isNotBlank(), shapes = ButtonDefaults.shapes()) { Text(L10n.text(R.string.ui_continue)) }
-        } else {
-            OfficialSignInButtons(s,vm.busy) { token -> vm.login("","",token) }
-            if(s.auth=="feedmebro-v1") {
-                OutlinedTextField(phone,{phone=it},singleLine=true,label={Text(L10n.text(R.string.ui_phone_number_with_country_code_2))},enabled=!vm.busy, modifier=Modifier.fillMaxWidth())
-                FilledTonalButton(onClick={vm.sms(phone)},enabled=!vm.busy) { Text(L10n.text(R.string.ui_send_sms_code)) }
+        AlbumGroup {
+            if(vm.stage=="admit") {
+                DeviceAdmissionView(vm, s)
+            } else if (vm.stage == "password") {
+                SecretField(L10n.text(R.string.ui_service_connection_password), password, { password = it }, !vm.busy)
+                Button({ vm.unlockConnection(password) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+                    enabled = !vm.busy && password.isNotBlank(), shapes = ButtonDefaults.shapes()) { Text(L10n.text(R.string.ui_continue)) }
+            } else {
+                OfficialSignInButtons(s,vm.busy) { token -> vm.login("","",token) }
+                if(s.auth=="feedmebro-v1") {
+                    OutlinedTextField(phone,{phone=it},singleLine=true,label={Text(L10n.text(R.string.ui_phone_number_with_country_code_2))},enabled=!vm.busy, modifier=Modifier.fillMaxWidth())
+                    FilledTonalButton(onClick={vm.sms(phone)},enabled=!vm.busy) { Text(L10n.text(R.string.ui_send_sms_code)) }
+                }
+                if (s.auth == "album-account-v1") AlbumSectionTitle(L10n.text(R.string.ui_sign_in_to_a_self_hosted_account))
+                if(s.auth!=null) SecretField(if(s.auth=="feedmebro-v1") L10n.text(R.string.ui_sms_verification_code) else L10n.text(R.string.ui_personal_sign_in_code),code,{code=it},!vm.busy)
+                Button(onClick={vm.login(phone.trim(),code.trim())},modifier=Modifier.fillMaxWidth().heightIn(min=48.dp),enabled = !vm.busy && (s.auth != "album-account-v1" || AlbumAccountService.acceptsLoginCode(code)),
+                    shapes = ButtonDefaults.shapes()) { Text(L10n.text(R.string.ui_open_my_albums)) }
+                if (s.auth == "album-account-v1") Text(L10n.text(R.string.ui_paste_the_full_fac_sign_in_code_your_administrator_sent),
+                    style = MaterialTheme.typography.bodySmall)
             }
-            if (s.auth == "album-account-v1") AlbumSectionTitle(L10n.text(R.string.ui_sign_in_to_a_self_hosted_account))
-            if(s.auth!=null) SecretField(if(s.auth=="feedmebro-v1") L10n.text(R.string.ui_sms_verification_code) else L10n.text(R.string.ui_personal_sign_in_code),code,{code=it},!vm.busy)
-            Button(onClick={vm.login(phone.trim(),code.trim())},modifier=Modifier.fillMaxWidth().heightIn(min=48.dp),enabled = !vm.busy && (s.auth != "album-account-v1" || AlbumAccountService.acceptsLoginCode(code)),
-                shapes = ButtonDefaults.shapes()) { Text(L10n.text(R.string.ui_open_my_albums)) }
-            if (s.auth == "album-account-v1") Text(L10n.text(R.string.ui_paste_the_full_fac_sign_in_code_your_administrator_sent),
-                style = MaterialTheme.typography.bodySmall)
         }
         if(vm.busy) LinearProgressIndicator(Modifier.fillMaxWidth())
         if (vm.notice.isNotEmpty()) AlbumNotice(vm.notice)

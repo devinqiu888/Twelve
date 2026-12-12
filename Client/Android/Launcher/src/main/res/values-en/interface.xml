@@ -85,7 +85,7 @@
     <string name="ui_couldnt_verify_the_simultaneous_download_limit_2">"Couldn’t verify the simultaneous download limit."</string>
     <string name="ui_create">"Create"</string>
     <string name="ui_create_album">"Create album"</string>
-    <string name="ui_create_an_album_or_join_one_with_a_friends_invitation">"Create an album or join one with a friend’s invitation."</string>
+    <string name="ui_create_an_album_or_join_one_with_a_friends_invitation">"Create your first album or join one a friend shared."</string>
     <string name="ui_creating">"Creating…"</string>
     <string name="ui_current_downloads">"Current downloads"</string>
     <string name="ui_current_service">"Current service"</string>
@@ -181,7 +181,7 @@
     <string name="ui_new_album_capacity_mib">"New album capacity (MiB)"</string>
     <string name="ui_new_devices_need_an_invitation_code">"New devices need an invitation code"</string>
     <string name="ui_new_invitation_link_created">"New invitation link created"</string>
-    <string name="ui_no_albums_yet">"No albums yet"</string>
+    <string name="ui_no_albums_yet">"Your albums will appear here"</string>
     <string name="ui_no_expiry">"No expiry"</string>
     <string name="ui_no_google_account_is_available_on_this_device">"No Google account is available on this device."</string>
     <string name="ui_no_photos_yet">"No photos yet"</string>

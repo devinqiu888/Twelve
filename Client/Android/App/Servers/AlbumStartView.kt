@@ -11,7 +11,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -32,11 +32,11 @@ internal fun AlbumStartView(
         ) {
             Spacer(Modifier.weight(1f))
             Image(painterResource(R.drawable.twelve_icon), contentDescription = null,
-                modifier = Modifier.size(112.dp).clip(MaterialTheme.shapes.large))
+                modifier = Modifier.size(112.dp).shadow(8.dp, MaterialTheme.shapes.large))
             Spacer(Modifier.height(20.dp))
             Text(L10n.text(if (pendingInvite) R.string.ui_join_friends_album else R.string.ui_welcome),
                 Modifier.semantics { heading() }, textAlign = TextAlign.Center,
-                style = MaterialTheme.typography.headlineLargeEmphasized)
+                fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, style = MaterialTheme.typography.headlineLarge)
             Spacer(Modifier.height(12.dp))
             Text(L10n.text(if (pendingInvite) R.string.ui_connect_to_your_friends_album_service_to_join_their_album
                 else R.string.ui_welcome_description), textAlign = TextAlign.Center,
@@ -52,10 +52,10 @@ internal fun AlbumStartView(
                     LoadingIndicator(Modifier.size(24.dp))
                     Spacer(Modifier.width(8.dp))
                 }
-                Text(L10n.text(R.string.ui_join_the_twelve_official_service))
+                Text(L10n.text(R.string.ui_join_the_twelve_official_service), style = MaterialTheme.typography.titleMedium)
             }
             Spacer(Modifier.height(8.dp))
-            FilledTonalButton(scan, enabled = !busy, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+            TextButton(scan, enabled = !busy, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
                 Icon(Icons.Rounded.QrCodeScanner, null)
                 Spacer(Modifier.width(8.dp))
                 Text(L10n.text(R.string.ui_scan_to_connect))

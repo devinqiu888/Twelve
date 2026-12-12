@@ -15,15 +15,38 @@ struct MediaDetailPager<Page: View>: View {
                             close: { dismiss() }, page: page)
             .background { AlbumPaper.background.ignoresSafeArea() }
             .overlay(alignment: .topTrailing) {
-                Button(L10n.text("完成")) { dismiss() }
-                    .buttonStyle(.bordered)
-                    .buttonBorderShape(.capsule)
-                    .padding(.horizontal, 16)
-                    .padding(.top, 4)
+                Button { dismiss() } label: {
+                    Text(L10n.text("完成"))
+                        .font(.body.weight(.semibold))
+                        .padding(.horizontal, 16)
+                        .frame(minHeight: 44)
+                        .mediaControlBackground(in: Capsule())
+                }
+                .buttonStyle(.plain)
+                .padding(.horizontal, 16)
+                .padding(.top, 4)
             }
             .tint(AlbumPaper.ink)
             .preferredColorScheme(.dark)
             .statusBarHidden()
+    }
+}
+
+extension View {
+    func mediaControlBackground<S: Shape>(in shape: S) -> some View {
+        foregroundStyle(.white)
+            .background(.black.opacity(0.65), in: shape)
+            .contentShape(shape)
+    }
+}
+
+struct MediaMoreButtonLabel: View {
+    var body: some View {
+        Label(L10n.text("更多操作"), systemImage: "ellipsis")
+            .labelStyle(.iconOnly)
+            .font(.system(size: 18, weight: .bold))
+            .frame(width: 44, height: 44)
+            .mediaControlBackground(in: Circle())
     }
 }
 

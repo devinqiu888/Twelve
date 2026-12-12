@@ -85,7 +85,7 @@
     <string name="ui_couldnt_verify_the_simultaneous_download_limit_2">"未能确认同时下载上限。"</string>
     <string name="ui_create">"创建"</string>
     <string name="ui_create_album">"新建相册"</string>
-    <string name="ui_create_an_album_or_join_one_with_a_friends_invitation">"创建相册，或通过好友的邀请加入。"</string>
+    <string name="ui_create_an_album_or_join_one_with_a_friends_invitation">"新建第一本，或加入好友分享的相册。"</string>
     <string name="ui_creating">"正在创建…"</string>
     <string name="ui_current_downloads">"当前下载"</string>
     <string name="ui_current_service">"当前服务"</string>
@@ -181,7 +181,7 @@
     <string name="ui_new_album_capacity_mib">"新相册容量（MiB）"</string>
     <string name="ui_new_devices_need_an_invitation_code">"首次加入需设备邀请码"</string>
     <string name="ui_new_invitation_link_created">"已生成新的邀请链接"</string>
-    <string name="ui_no_albums_yet">"还没有相册"</string>
+    <string name="ui_no_albums_yet">"这里会收藏你的相册"</string>
     <string name="ui_no_expiry">"长期"</string>
     <string name="ui_no_google_account_is_available_on_this_device">"此设备没有可用的 Google 账号。"</string>
     <string name="ui_no_photos_yet">"相册里还没有照片"</string>

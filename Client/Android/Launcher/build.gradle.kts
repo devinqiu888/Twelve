@@ -20,7 +20,7 @@ android {
         resValue("string", "google_server_client_id", providers.gradleProperty("twelveGoogleWebClientId").orElse(providers.gradleProperty("TwelveGoogleWebClientId")).orElse("").get())
         minSdk = 29
         targetSdk = 36
-        versionCode = 17
+        versionCode = 18
         versionName = "0.3.9"
     }
     compileOptions {

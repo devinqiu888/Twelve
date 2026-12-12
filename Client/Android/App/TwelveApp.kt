@@ -22,6 +22,8 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.QrCodeScanner
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -165,12 +167,20 @@ private val twelveShapes = Shapes(
 
 @Composable
 internal fun AlbumPageTitle(text: String, modifier: Modifier = Modifier) {
-    Text(text, modifier.semantics { heading() }, style = MaterialTheme.typography.headlineMediumEmphasized)
+    Text(text, modifier.semantics { heading() }, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.headlineLarge)
 }
 
 @Composable
 internal fun AlbumSectionTitle(text: String) {
-    Text(text, Modifier.semantics { heading() }, style = MaterialTheme.typography.titleMediumEmphasized)
+    Text(text, Modifier.semantics { heading() }, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.titleSmall)
+}
+
+@Composable
+internal fun AlbumGroup(content: @Composable ColumnScope.() -> Unit) {
+    Surface(Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.medium,
+        color = MaterialTheme.colorScheme.surfaceContainer) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp), content = content)
+    }
 }
 
 @Composable
@@ -178,7 +188,7 @@ internal fun AlbumDataRow(label: String, value: String) {
     val labelStyle = MaterialTheme.typography.bodyMedium
     val labelColor = MaterialTheme.colorScheme.onSurfaceVariant
     val valueStyle = MaterialTheme.typography.bodyLarge
-    BoxWithConstraints(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}) {
+    BoxWithConstraints(Modifier.fillMaxWidth().padding(vertical = 4.dp).semantics(mergeDescendants = true) {}) {
         if (maxWidth < 300.dp || LocalDensity.current.fontScale >= 1.3f) {
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(label, style = labelStyle, color = labelColor)
@@ -237,8 +247,20 @@ private fun AlbumNavigator(library: AlbumLibrary) {
                 } else {
                     Column(Modifier.widthIn(max = 600.dp).fillMaxWidth().verticalScroll(rememberScrollState())
                         .padding(horizontal = 20.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                        FilledTonalIconButton(onClick = back) {
-                            Icon(Icons.AutoMirrored.Rounded.ArrowBack, L10n.text(R.string.ui_back_to_home))
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            AlbumAction(Icons.AutoMirrored.Rounded.ArrowBack, L10n.text(R.string.ui_back_to_home), true, action = back)
+                            Text(L10n.text(R.string.ui_album_service), Modifier.weight(1f),
+                                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                                style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                            Spacer(Modifier.width(48.dp))
+                        }
+                        Button({ library.scanning = true }, enabled = !library.busy,
+                            modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                                contentColor = MaterialTheme.colorScheme.primary)) {
+                            Icon(Icons.Rounded.QrCodeScanner, null)
+                            Spacer(Modifier.width(8.dp))
+                            Text(L10n.text(R.string.ui_scan_to_connect))
                         }
                         AlbumServerSettingsView(library.serviceHistory, library.busy) {
                             page = "home"

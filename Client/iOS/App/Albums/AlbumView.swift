@@ -31,6 +31,7 @@ struct AlbumView: View {
     @State private var picks: [PhotosPickerItem] = []
     @State private var failure: String?
     @State private var loadFailed = false
+    @State private var showingUploadRetry = false
     @State private var refreshID = UUID()
     @State private var loadedCache = false
     @StateObject private var photoDeletion = AlbumPhotoDeletion()
@@ -93,28 +94,23 @@ struct AlbumView: View {
         }
     }
 
+    private var uploadRetryID: UUID? {
+        guard phase == .active, failure == nil, batch.notice == nil, selected == nil, previewItem == nil,
+              !showingSettings, invitationAction == nil, sharedOriginals == nil, acceptance == nil else { return nil }
+        return uploads.retryID
+    }
+
     private struct SyncKey: Equatable {
         let active: Bool
         let version: String?
         let uploaded: Int
     }
 
-    @ViewBuilder private var notices: some View {
-        if loadFailed {
-            Button(L10n.text("重新读取相册")) { Task { await refresh() } }
-        }
-        if !uploads.running, !uploads.remaining.isEmpty {
-            HStack {
-                Button(L10n.text("重试剩余 %1$@ 项", String(describing: uploads.remaining.count))) { library.startUploads(in: album.id) }
-                Spacer()
-                Button(L10n.text("取消")) { uploads.discard() }
-            }
-        }
-    }
-
     var body: some View {
         VStack(spacing: 0) {
-            notices
+            if loadFailed {
+                Button(L10n.text("重新读取相册")) { Task { await refresh() } }
+            }
             if items.isEmpty {
                 ScrollView {
                     if loading { ProgressView(L10n.text("正在读取照片")) }
@@ -149,8 +145,18 @@ struct AlbumView: View {
         }
         .albumPageBackground()
         .albumMessageAlert($failure, title: L10n.text("无法完成操作"))
-        .albumMessageAlert(Binding(get: { uploads.failure }, set: { _ in uploads.dismissFailure() }),
-                           title: L10n.text("上传失败"))
+        .onChange(of: uploadRetryID, initial: true) { _, id in
+            showingUploadRetry = id != nil
+        }
+        .alert(uploads.failure == nil ? L10n.text("上传已停止") : L10n.text("上传失败"),
+               isPresented: $showingUploadRetry) {
+            Button(L10n.text("重试剩余 %1$@ 项", String(uploads.remaining.count))) {
+                library.startUploads(in: album.id)
+            }
+            Button(L10n.text("取消"), role: .cancel) { uploads.discard() }
+        } message: {
+            if let reason = uploads.failure { Text(reason) }
+        }
         .navigationBarTitleDisplayMode(.inline)
         .navigationTitle(batch.status?.savedCountTitle ?? (batch.selecting ? (batch.selection.isEmpty ? L10n.text("选择项目") : L10n.text("已选 %1$@ 项", String(describing: batch.selection.count))) : album.title))
         .navigationBarBackButtonHidden(batch.selecting && batch.status == nil)

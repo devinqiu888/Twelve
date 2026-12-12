@@ -7,6 +7,7 @@
 "」？" = "”?";
 "上传中预留" = "Reserved for uploads";
 "上传失败" = "Upload failed";
+"上传已停止" = "Upload stopped";
 "上传已预留" = "Reserved for uploads";
 "上传限制（MiB）" = "Upload limits (MiB)";
 "下载" = "Download";

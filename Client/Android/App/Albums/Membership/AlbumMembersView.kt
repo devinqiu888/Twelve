@@ -14,8 +14,10 @@ import androidx.compose.runtime.*
     AlbumPageTitle(L10n.text(R.string.ui_album_settings_2))
     if (vm.instance?.api == AlbumServer.official) {
         AlbumSectionTitle(L10n.text(R.string.ui_security))
-        OutlinedButton(vm::encryptionSettings, enabled = !vm.busy) {
-            Text(L10n.text(R.string.ui_end_to_end_encryption_2) + if (listedAlbum?.keyID == null) L10n.text(R.string.ui_off) else L10n.text(R.string.ui_on))
+        AlbumGroup {
+            OutlinedButton(vm::encryptionSettings, enabled = !vm.busy) {
+                Text(L10n.text(R.string.ui_end_to_end_encryption_2) + if (listedAlbum?.keyID == null) L10n.text(R.string.ui_off) else L10n.text(R.string.ui_on))
+            }
         }
     }
     vm.membership?.let { membership ->
@@ -37,24 +39,26 @@ import androidx.compose.runtime.*
 private fun AlbumMembershipControls(vm: AlbumLibrary, m: Membership) {
     var removing by remember { mutableStateOf<Applicant?>(null) }
     AlbumSectionTitle(L10n.text(R.string.ui_management))
-    AlbumDataRow(L10n.text(R.string.ui_my_role), if (m.owner) L10n.text(R.string.ui_album_owner) else L10n.text(R.string.ui_co_manager))
-    AlbumDataRow(L10n.text(R.string.ui_authentication_method), when (vm.instance?.auth) {
-        "feedmebro-v1" -> L10n.text(R.string.ui_legacy_authentication_service)
-        "album-account-v1" -> L10n.text(R.string.ui_self_hosted_account)
-        else -> L10n.text(R.string.ui_this_device)
-    })
+    AlbumGroup {
+        AlbumDataRow(L10n.text(R.string.ui_my_role), if (m.owner) L10n.text(R.string.ui_album_owner) else L10n.text(R.string.ui_co_manager))
+        AlbumDataRow(L10n.text(R.string.ui_authentication_method), when (vm.instance?.auth) {
+            "feedmebro-v1" -> L10n.text(R.string.ui_legacy_authentication_service)
+            "album-account-v1" -> L10n.text(R.string.ui_self_hosted_account)
+            else -> L10n.text(R.string.ui_this_device)
+        })
 
-    if (m.owner && vm.instance?.auth != null) {
-        OutlinedButton({ vm.authority(AuthorityAction("verify", L10n.text(R.string.ui_verify_administrator_identity), "0")) }, enabled = !vm.busy) { Text(L10n.text(R.string.ui_verify_administrator_identity)) }
-        m.offeredTo?.let { name ->
-            AlbumDataRow(L10n.text(R.string.ui_pending_ownership_transfer), name)
-            TextButton({ vm.review(mapOf("action" to "cancelOffer")) }, enabled = !vm.busy) { Text(L10n.text(R.string.ui_withdraw_transfer_invitation)) }
+        if (m.owner && vm.instance?.auth != null) {
+            OutlinedButton({ vm.authority(AuthorityAction("verify", L10n.text(R.string.ui_verify_administrator_identity), "0")) }, enabled = !vm.busy) { Text(L10n.text(R.string.ui_verify_administrator_identity)) }
+            m.offeredTo?.let { name ->
+                AlbumDataRow(L10n.text(R.string.ui_pending_ownership_transfer), name)
+                TextButton({ vm.review(mapOf("action" to "cancelOffer")) }, enabled = !vm.busy) { Text(L10n.text(R.string.ui_withdraw_transfer_invitation)) }
+            }
         }
     }
     HorizontalDivider()
     if (m.requests.isNotEmpty()) AlbumSectionTitle(L10n.text(R.string.ui_pending_requests) + m.requests.size)
     m.requests.forEach { p->
-        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        AlbumGroup {
             Text(p.name, style = MaterialTheme.typography.titleSmall)
             if (p.note.isNotBlank()) Text(p.note, style = MaterialTheme.typography.bodyMedium)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -206,14 +206,14 @@ internal fun MediaDetailView(
 
             Row(Modifier.align(Alignment.TopCenter).fillMaxWidth().statusBarsPadding().padding(horizontal = 8.dp),
                 verticalAlignment = Alignment.CenterVertically) {
-                Text(item.original.name, Modifier.weight(1f).background(Color.Black.copy(alpha = .72f))
-                    .padding(horizontal = 8.dp), maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+                Text(item.original.name, Modifier.weight(1f).background(Color.Black.copy(alpha = .62f), MaterialTheme.shapes.large)
+                    .padding(horizontal = 16.dp, vertical = 10.dp), style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                 TextButton(close, colors = ButtonDefaults.textButtonColors(
                     containerColor = Color.Black.copy(alpha = .72f),
                     contentColor = Color.White)) { Text(L10n.text(R.string.ui_done_2)) }
             }
-            Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().navigationBarsPadding()
-                .background(Color.Black.copy(alpha = .72f)).padding(horizontal = 8.dp),
+            Column(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(12.dp)
+                .background(Color.Black.copy(alpha = .72f), MaterialTheme.shapes.extraLarge).padding(horizontal = 12.dp, vertical = 4.dp),
                 horizontalAlignment = Alignment.CenterHorizontally) {
                 if (album.locked) Text(L10n.text(R.string.ui_unlock_this_album_first))
                 else if (!canRead) Text(stringResource(R.string.original_preview_only))
