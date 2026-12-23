@@ -44,6 +44,7 @@ with TemporaryDirectory(dir=output.parent) as folder:
         for name in [".env.example", ".gitignore", "compose.public-https.yaml"]:
             archive.write(deploy / name, prefix + name)
         archive.write(root / "Docs/NAS.md", prefix + "README.md")
+        archive.write(root / "LICENSE", prefix + "LICENSE")
         dockerfile = (deploy / "Dockerfile").read_text().replace("Backend/", "FriendAlbum/")
         dockerfile = dockerfile.replace("RUN npm ci --prefix FriendAlbum/NAS --omit=dev --ignore-scripts --no-audit --no-fund",
                                         """RUN node --input-type=module -e "await import('./FriendAlbum/NAS/console-auth.mjs')" """.rstrip())

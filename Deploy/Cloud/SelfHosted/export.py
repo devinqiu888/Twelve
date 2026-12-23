@@ -20,6 +20,10 @@ with TemporaryDirectory(dir=output.parent) as directory:
     with ZipFile(archive, "w", compression=ZIP_DEFLATED) as package:
         for path, name in [(worker, "worker.mjs"), (here / "wrangler.example.toml", "wrangler.toml"),
                            (here / "README.md", "README.md"), (here / "console.sql", "console.sql"),
+                           (root / "LICENSE", "LICENSE"),
+                           (root / "Backend/Connection/vendor/LICENSE", "licenses/qrcode-generator.txt"),
+                           (root / "node_modules/hono/LICENSE", "licenses/hono.txt"),
+                           (root / "node_modules/jose/LICENSE.md", "licenses/jose.md"),
                            (here / "invite-uses.sql", "invite-uses.sql"),
                            (root / "Backend/Cloud/schema.sql", "albums.sql"),
                            (root / "Backend/Cloud/merge-album-settings.sql", "merge-album-settings.sql"),

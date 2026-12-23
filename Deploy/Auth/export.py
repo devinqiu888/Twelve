@@ -18,8 +18,7 @@ def export_service(archive, service, prefix):
     folder = deploy / service
     archive.write(album / "Docs/Auth" / (service + ".md"), prefix + "README.md")
     archive.write(source / ".gitignore", prefix + ".gitignore")
-    if (source / "LICENSE").is_file():
-        archive.write(source / "LICENSE", prefix + "LICENSE")
+    archive.write(album / "LICENSE", prefix + "LICENSE")
     files = ["shared/accounts.mjs", "shared/grants.mjs", "shared/schema.sql"]
 
     if service == "Docker":

@@ -24,7 +24,8 @@
   <a href="#getting-started">Getting started</a> ·
   <a href="#self-hosting">Self-hosting</a> ·
   <a href="Docs/UserGuide.md">User guide (中文)</a> ·
-  <a href="Docs/FAQ.md">FAQ (中文)</a>
+  <a href="Docs/FAQ.md">FAQ (中文)</a> ·
+  <a href="#license">License</a>
 </p>
 
 **Twelve** is a shared photo album for **iPhone, Android and HarmonyOS**. Send one album link to your group chat. Everyone can add photos, Live Photos and videos from their own phone, then save the originals they want to keep.
@@ -146,3 +147,9 @@ I'd like to build desktop apps for Linux, macOS and Windows so you can pick phot
 Twelve (拾贰) is the name of a friend's cat. Whenever we get together, each of us goes home with a little piece of the day on our phone. I wanted us to be able to open the same album years later and remember the whole day. So I borrowed the cat's name.
 
 I built Twelve by vibe coding with GPT 6.2 Astra. I published the clients, the self-hosted services and the shared encryption and transfer code so you can use Twelve with friends, see where your photos live and decide how to keep them.
+
+## License
+
+Twelve's original code and documentation use the [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) source-available license. Anyone except Anthropic and the other parties listed in Section 2 may use, modify, distribute and sell the work. When distributing copies or derivative works, keep the copyright notice, permission notice and Section 2 restrictions.
+
+Independent developers may choose tools such as Claude Code for their own projects. This gives Anthropic no rights to retain the code or use it for training or evaluation. Third-party components keep their own licenses.
